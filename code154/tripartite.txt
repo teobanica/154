@@ -1,0 +1,7 @@
+Leaf identities: 10 orthogonal nine-term rows, skew complement of rank 2.
+Quotient graph: 21 vertices, 99 edges, degree 18 once and 9 twenty times.
+side 21 order 441 tripartite 9 bipartite 201 rank one 21 cells 194481
+side 24 order 576 tripartite 9 bipartite 267 rank one 24 cells 331776
+side 27 order 729 tripartite 9 bipartite 342 rank one 27 cells 531441
+side 30 order 900 tripartite 9 bipartite 426 rank one 30 cells 810000
+side 60 order 3600 tripartite 9 bipartite 1761 rank one 60 cells 12960000

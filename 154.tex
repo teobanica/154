@@ -1,0 +1,1294 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=25mm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array,xcolor}
+\usepackage[expansion=false]{microtype}
+\usepackage[titles]{tocloft}
+\usepackage{hyperref}
+
+\definecolor{citeblue}{RGB}{0,62,168}
+\definecolor{linkred}{RGB}{168,24,36}
+\definecolor{urlgreen}{RGB}{0,104,74}
+\hypersetup{
+    colorlinks=true,
+    citecolor=citeblue,
+    linkcolor=linkred,
+    urlcolor=urlgreen,
+    pdftitle={Commuting families of Hadamard matrices 6: extremal tori},
+    pdfauthor={T. Banica and S. Pineda Montoya}
+}
+
+\newtheorem*{theoremA}{Theorem A}
+\newtheorem*{theoremB}{Theorem B}
+\newtheorem*{theoremC}{Theorem C}
+\newtheorem*{theoremD}{Theorem D}
+\newtheorem*{theoremE}{Theorem E}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{question}[theorem]{Question}
+
+\ifdefined\pdfinfoomitdate
+    \pdfinfoomitdate=1
+    \pdfsuppressptexinfo=15
+    \pdftrailerid{}
+\fi
+
+\setlength{\emergencystretch}{2em}
+
+\raggedbottom
+
+\title{Commuting families of Hadamard matrices\\6: extremal tori}
+\author{T. Banica and S. Pineda Montoya}
+\date{}
+
+\begin{document}
+\postdisplaypenalty=10000
+\setlength{\extrarowheight}{1pt}
+
+\maketitle
+
+\begin{abstract}
+How can we put $m(m+1)/2$ independent phases into a Hadamard matrix of order $m^2$ so that all the resulting matrices commute? Each phase acts on a line or on a plane. In order $16$ we find $13$ ways, up to permutations, to distribute the phases among the entries. Each gives a continuum of inequivalent tori. We also construct examples where a single phase occupies a complete tripartite graph. For smooth commuting families the affine dimension bound holds at every Hermitian point up to a scalar. At equality the tangent space determines a unique affine torus containing the connected component. In square orders up to $16$ this rigidity holds without any extra assumption. In order $25$ a single common eigenvector supported on $5$ coordinates or a single constant eigenvalue ratio on an open set suffices.
+\end{abstract}
+
+\begingroup
+\color{linkred}
+\setlength{\cftbeforesecskip}{0pt}
+\addtolength{\baselineskip}{1pt}
+\tableofcontents
+\endgroup
+
+\addtolength{\baselineskip}{-0.2pt}
+
+\section*{Introduction}
+\phantomsection\addcontentsline{toc}{section}{Introduction}
+
+Divide a Hadamard matrix of order $16$ into $4\times 4$ blocks. Multiply the diagonal blocks by arbitrary phases, and multiply any $2$ blocks facing one another across the diagonal by the same phase. We have used $4+6=10$ parameters. With a suitable choice of the initial matrix all the resulting matrices are Hadamard and commute with one another \cite{comm1}. Even a smooth commuting family cannot have more parameters \cite{comm2}.
+
+Can we recognize this construction from the family? Each of the $4$ diagonal phases occurs in $4$ rows, and each of the $6$ other phases in $8$ rows. We can read these numbers directly from the matrices. Indeed, $2$ entries carry the same phase precisely when their quotient stays constant as the parameters vary.
+
+Now cut a block of $4$ rows in half. A phase can multiply a $2\times 8$ rectangle and its transpose, still covering $32$ entries, now in $10$ rows. We will see how to do this by changing basis in a plane. At the point where all the phases are $1$, the change is invisible.
+
+\begin{samepage}
+\begin{theoremA}
+In order $16$ there are at least $4$ commuting affine tori of dimension $10$, inequivalent under fixed row and column permutations and fixed row and column phases. They have a common real point.
+\end{theoremA}
+\end{samepage}
+
+We call such a family affine when the arguments of its entries are affine functions of real parameters. The maximal dimension in order $m^2$ is then $m(m+1)/2$, counting scalar multiples. We call a commuting affine family with this dimension extremal. What remains of this description when we allow the arguments to be arbitrary $C^1$ functions?
+
+For a family through a Hermitian matrix we can start with the diagonal entries. After normalization the eigenvalues are signs, and each diagonal entry is a weighted average of these signs. As the eigenvalues move on the circle, the modulus of this average has to remain constant. Its first derivative vanishes automatically. The next term already gives a dimension bound.
+
+\begin{samepage}
+\begin{theoremB}
+A commuting $C^1$ manifold of complex Hadamard matrices of order $N$ containing a Hermitian matrix up to a scalar has dimension at most $(N+\sqrt N)/2$.
+\end{theoremB}
+\end{samepage}
+
+In \cite{comm2} the diagonal was assumed constant. Here we allow both signs on the diagonal of the Hermitian matrix. At equality we can recover the distribution of phases among the entries from the derivatives alone.
+
+\begin{samepage}
+\begin{theoremC}
+Let $\mathcal M$ be a commuting $C^1$ manifold of complex Hadamard matrices of order $m^2$ and dimension $m(m+1)/2$. At any Hermitian point of $\mathcal M$ there is a unique extremal affine torus through that point with the same tangent space. The whole connected component of the point in $\mathcal M$ is open in this torus.
+\end{theoremC}
+\end{samepage}
+
+A curve on a surface can of course leave its tangent plane. In our problem, commutation reduces such a departure to a possible splitting of $2$ eigenvalues on each plane. Flatness lets us measure the size of this splitting by summing the squares of certain matrix entries. We prove that the splitting vanishes identically. In fact, tangency at any one point suffices for this conclusion.
+
+Through order $16$ every connected commuting $C^1$ manifold attaining the square bound is open in an extremal affine torus. For larger $m$ the conclusion still holds under the following assumption. Choose a common eigenbasis and set aside the vectors having just $m$ nonzero coordinates. Among the remaining vectors we must be able to form disjoint pairs, with at most $11$ vectors left over, such that in each pair the $2$ eigenvalues have constant ratio on the same nonempty open set.
+
+At $m=5$ this leaves a natural question. Do we need to see several pairs before we recognize the torus? In the usual symmetric example, $5$ eigenvectors live on the diagonal blocks and $10$ pairs of eigenvalues travel in opposite positions on the circle. It turns out that just one of these features, observed once, suffices.
+
+\begin{samepage}
+\begin{theoremD}
+A connected commuting $C^1$ manifold of complex Hadamard matrices of order $25$ and dimension $15$ is open in an extremal affine torus if and only if it has a common eigenvector supported on $5$ coordinates. Equivalently, in some common eigenbasis the ratio of $2$ eigenvalues is constant on a nonempty open subset.
+\end{theoremD}
+\end{samepage}
+
+The dimension $15$ is maximal by \cite{comm3}. For a possible exception to rigidity the common eigenbasis would have a remarkable arithmetic property. The squared moduli of all its entries would be multiples of $1/25$, and its sparsest row would have $9,10,13,16$ or $19$ nonzero entries. There is also a test involving only tangent matrices. For a curve $H(t)$ in the manifold, the Hermitian matrix $-iH(t)^*H'(t)/25$ records the angular velocities of the eigenvalues. The maximum number of distinct velocities is $15$ on the torus and would jump all the way to $25$ in any exception.
+
+Let us come back to order $16$. Besides the $4$ diagonal squares we have $6$ pairs of rectangles, each consisting of a rectangle and its transpose. We call this partition of the matrix the support of the torus. How many different supports can occur?
+
+\begin{samepage}
+\begin{theoremE}
+In order $16$ there are exactly $13$ supports up to permutations. The rectangle pairs have shape $4\times 4$ or $2\times 8$ up to transposition, and the number of the latter is $0,2,4$ or $6$. $2$ tests on the intersections of the sides and on the lengths of the summands in row scalar products characterize the possible supports. Each admits a real point and gives a continuum of inequivalent extremal tori.
+\end{theoremE}
+\end{samepage}
+
+In higher orders one phase can even occupy the rectangles between all $3$ pairs of sets in a partition into $3$ parts. We construct examples for $3$ dividing $m$ and $m\ge21$. Our construction first uses a small skew-symmetric matrix, and then replaces its coordinates by Fourier vectors in $9$ different ways. The threshold $21$ is sharp for this method with the same assignment of coordinates to blocks in every copy. If the assignment varies, we obtain the lower bound $15$ for the method in general and $18$ for our particular matrix.
+
+The paper is organized as follows. Sections 1-3 reduce equality to an orthogonal decomposition and give the tripartite construction. Sections 4-5 deal with the first square orders and with tori through a common real point. Sections 6-8 pass from a Hermitian point to a tangent torus and from tangency to containment. Section 9 studies rigidity by pairing eigenvalues, in particular through order $16$. Section 10 deals with order $25$. Section 11 returns to the classification of supports, and Section 12 gives the computational checks.
+
+\medskip
+\noindent\textit{Acknowledgments.} OpenAI ChatGPT and Codex assisted with the mathematical exploration, the proofs, the computer programs and the preparation of the manuscript. Anthropic Claude helped with the reports, sometimes leading to new theorems. We are very grateful to both.
+
+\section{Freeing the phases}
+
+Divide a complex Hadamard matrix $H$ of order $N$ by $\sqrt N$. The resulting matrix $U$ is a flat unitary, meaning that all its entries have modulus $1/\sqrt N$. We require $U_xU_y=U_yU_x$ for every $2$ values of the parameter. We keep the row and column phases, since the usual equivalences of Hadamard matrices can destroy commutation.
+
+In an affine family \cite{tad} we have $(U_x)_{ij}=(U_0)_{ij} e^{iL_{ij}(x)}$, with $L_{ij}$ real linear forms. For example, if the only forms are $x,y,x+y$, the entries carry $3$ different phases but we have just $2$ independent parameters. We show that such a dependence is impossible at the maximal dimension $s=m(m+1)/2$ in order $N=m^2$. We call a commuting affine family attaining this dimension extremal.
+
+\begin{samepage}
+\begin{proposition}
+Every extremal commuting affine family of flat unitaries of order $m^2$ is locally open in a torus
+$$U_z=\sum_{\alpha=1}^s z_\alpha T_\alpha,\qquad z\in\mathbb T^s.$$
+The coefficients have disjoint entry supports. On mutually orthogonal subspaces they are unitary and they vanish on the orthogonal complements. There are $m$ coefficients of rank $1$ and $\binom m2$ of rank $2$.
+\end{proposition}
+\end{samepage}
+
+\begin{proof}
+List the distinct forms as $L_1,\ldots,L_r$. Let $T_\alpha$ agree with $U_0$ where the form is $L_\alpha$, and be zero elsewhere. Simultaneous diagonalization of the commuting unitaries thus gives
+$$U_x=\sum_{\alpha=1}^r e^{iL_\alpha(x)} T_\alpha,\qquad
+V^*U_xV=\operatorname{diag}(\lambda_1(x),\ldots,\lambda_N(x)).$$
+The off-diagonal entries in the second formula vanish identically. By independence of the exponentials on an open set, each $V^*T_\alpha V$ is diagonal.
+
+Now a diagonal entry $\lambda_j(x)$ is a sum of exponentials of constant modulus $1$. Restrict $x$ to a line segment where the frequencies are distinct. If at least $2$ terms occur, the largest frequency minus the smallest occurs just once in $|\lambda_j(x)|^2$, with a nonzero coefficient. Thus exactly one term occurs, with coefficient of modulus $1$. This gives the asserted orthogonal subspaces, as in \cite{comm1}.
+
+Each rank $1$ term is $\lambda vv^*$ for a unit vector $v$. The diagonal shows that each nonzero coordinate has squared modulus $1/m$. Thus it occupies a square on $m$ indices. These squares are disjoint, so there are at most $m$ such terms. With $l$ terms of rank $1$ the sum of the ranks gives
+$$m^2= N\ge l+2(r-l)=2r-l\ge2s-m=m^2,$$
+since $r\ge s$ by the dimension of the family. Hence $l=m$ and $r=s$. All the other terms have rank $2$. The $s$ linear parts must be independent, so the phase map has full rank.
+\end{proof}
+
+Absorb the fixed phases of the rank $1$ terms into the variables. By diagonal conjugation we can suppose that these terms project onto the normalized constants on disjoint blocks $B_1,\ldots,B_m$. The other coefficients vanish on every diagonal block and kill every block constant on both sides. Thus the sum of the entries of any one of these coefficients along a row or column of any block is zero. We have to fill the off-diagonal blocks subject to this condition.
+
+\section{The planes of rank 2}
+
+Fix a phase of rank $2$. Its coefficient $T$ acts on a plane in $\mathbb C^{m^2}$. To see where this phase occurs in the matrix, join indices $a,b$ when $T_{ab}\ne0$. There are no loops, since the diagonal squares have already been filled. We will see that $T_{ab}\ne0$ if and only if $T_{ba}\ne0$.
+
+\begin{samepage}
+\begin{theorem}
+After multiplication by a scalar phase, a rank $2$ coefficient of an extremal torus is a Hermitian unitary on its plane. Its nonzero rows split into $2$ or $3$ parts such that $T_{ij}\ne0$ precisely for indices in different parts. Thus, apart from isolated vertices, the graph is complete bipartite or complete tripartite. The part sizes $a,b,c$ satisfy
+$$ab+bc+ca=m^2,$$
+where we put $c=0$ in the bipartite case.
+\end{theorem}
+\end{samepage}
+
+\begin{proof}
+Trace zero gives $2$ opposite eigenvalues. We can write the coefficient up to phase as $uu^*-vv^*$ with orthonormal vectors $u,v$. The diagonal equation gives $|u_i|=|v_i|$ for each $i$. Multiply $u_i,v_i$ by the same phase, chosen to make $u_iv_i$ real and positive whenever it is nonzero. This diagonal conjugation, used for the present coefficient alone, gives $v=\bar u$. Writing $u=x+iy$ with $x,y$ real gives
+$$T_{ij}=2i(y_i x_j-x_i y_j).$$
+The nonzero entries are proportional to the nonzero minors of a $2$-column real matrix. All those minors have the same absolute value.
+
+Choose $2$ independent rows as a basis of the row plane. The coordinates of any other row are ratios of minors, hence $0,1$ or $-1$. Up to sign the possible nonzero directions are $(1,0),(0,1),(1,1),(1,-1)$. The last $2$ cannot both occur, as their determinant has absolute value $2$. Proportional rows give a part and zero rows give the isolated vertices. Finally the squared Hilbert-Schmidt norm is $2$ and every occupied entry contributes $1/m^2$. Counting unordered edges proves the formula.
+\end{proof}
+
+The separate diagonal conjugation used in this proof need not work for the other planes. For the individual plane, $-imT$ in the above coordinates is the skew-adjacency matrix of an oriented graph. Thus the description of its support also follows from the skew-rank $2$ classification of Li and Yu \cite{skew}. To reconstruct the torus the phases on the vertices must be put back before the planes are compared.
+
+\section{How a part meets a block}
+
+We have $2$ partitions to compare. The $m$ diagonal squares determine blocks of indices, the same for every coefficient. Each rank $2$ coefficient then determines its own parts by Section 2. A part can meet several blocks. Conversely, all the indices of a block occurring in one coefficient belong to the same part, since the diagonal block has no edges.
+
+\begin{samepage}
+\begin{lemma}
+For a part $A$ and a diagonal block $B$, the size of $A\cap B$ is never $1$ or $m-1$. If it is positive the phases of the parallel rows on this intersection add to zero.
+\end{lemma}
+\end{samepage}
+
+\begin{proof}
+Pick a vertex $v$ in a different part. The nonzero entries of row $v$ in block $B$ occur exactly on $A\cap B$. Their sum is zero since the coefficient kills the constants on $B$. Each has the same modulus. This excludes one and proves the phase statement, since rows in $A$ are parallel and the matrix is Hermitian up to a phase.
+
+If the size were $m-1$, the remaining entry in the same row and block would belong to a different coefficient. Its row sum on $B$ would be nonzero. Here $v$ lies outside $B$ by the diagonal block condition.
+\end{proof}
+
+With $2$ parts the entire coefficient is determined by one rectangular matrix. In this case the rank $2$ operator has a particularly simple action.
+
+\begin{samepage}
+\begin{proposition}
+In the bipartite case there are unit vectors $x,y$ supported on the $2$ parts, flat on their supports, such that up to a scalar the coefficient is
+$$xy^*+yx^*.$$
+Conversely, an orthogonal collection of such pairs, orthogonal also to the block constants, gives an extremal torus whenever the associated rectangles partition the off-diagonal blocks and the $2$ support sizes in every pair have product $m^2$.
+\end{proposition}
+\end{samepage}
+
+\begin{proof}
+In the $2$ parts the Hermitian matrix has off-diagonal blocks $R,R^*$, with $R$ of rank $1$ and singular value one. Write $R=xy^*$. Constant entry modulus forces both vectors to be flat on their supports. Conversely the matrix interchanges the $2$ unit vectors. Together with the constant lines the corresponding operators are unitary on orthogonal spaces. The rectangle condition makes every entry have modulus $1/m$, and the squared norms of all entries show that the sum of the dimensions is $m^2$.
+\end{proof}
+
+With $3$ parts we have $3$ directions, one per part, but the coefficient uses only a plane. The direction left over must be accounted for by the other coefficients. This gives a restriction on how the parts can overlap.
+
+\begin{samepage}
+\begin{proposition}\label{couplers}
+Suppose a tripartite plane has parts $A,B,C$ of sizes $a,b,c$. There must be at least $2$ other planes each having a single part meeting all $3$ of $A,B,C$. Each of these parts has size at least $6$. Moreover the original tripartite plane is impossible if a Hermitian point of the torus can be made real by diagonal conjugation.
+\end{proposition}
+\end{samepage}
+
+\begin{proof}
+Work in the coordinates of Section 2 and absorb the signs of the parallel rows into the coordinate phases. The $3$ normalized part indicators span a $3$-dimensional space $L$ containing the plane. Each indicator is orthogonal to the minimal lines by the block sum condition. In this basis the coefficient is $i/m$ times a real skew-symmetric matrix whose $3$ upper entries have magnitudes $\sqrt{ab},\sqrt{ac},\sqrt{bc}$. Its kernel in $L$ is therefore a unit vector $w$ with coordinate magnitudes $\sqrt{bc}/m,\sqrt{ac}/m,\sqrt{ab}/m$. In particular $w$ is nonzero on all $3$ parts.
+
+Decompose $w$ over the remaining planes. For each nonzero projection, its projection back onto $L$ is a nonzero multiple of $w$, by orthogonality and by taking the scalar product with $w$. The corresponding plane must meet all $3$ parts. Since the graph edges are disjoint, the common vertices lie in just one part of the other plane. Its intersections with at least $3$ different blocks give the size bound. If just one such projection were nonzero, $w$ would belong to that plane, supported on a single part. In a tripartite plane this is impossible by the kernel calculation, and in a bipartite plane it would make $w$ flat on its support. This would force $a=b=c$, contradicting $3a^2=m^2$.
+
+Finally the product of the $3$ cyclic entries around a triangle of the coefficient is purely imaginary and nonzero. This product is unchanged by diagonal conjugation. At a Hermitian point the phase of the Hermitian coefficient is a sign, which proves the last statement.
+\end{proof}
+
+\subsection*{A tripartite construction}
+
+Let us construct an example with $3$ parts. For $m=3k$, the sizes $k,k,4k$ give $k^2+4k^2+4k^2=m^2$. We start with the sizes $1,1,4$ and replace a coordinate by a unit vector flat on $k$ sites. Each nonzero entry of modulus $1/3$ will then become a rectangle of entries of modulus $1/(3k)$. To fill a pair of whole blocks of side $3k$ we need $9$ such rectangles.
+
+There are $2$ orthogonality problems here. First we need to complete our initial plane to a basis of a small coordinate space. Then we have to choose the vectors on $k$ sites for the $9$ copies. We use a Walsh matrix for the first problem and ordinary Fourier matrices for the second.
+
+\begin{samepage}
+\begin{theorem}\label{tripartite}
+For every multiple $m$ of $3$ with $m\ge21$, an extremal commuting affine torus of order $m^2$ can have $9$ tripartite coefficients. Each has parts of sizes $k,k,4k$, where $k=m/3$. All the other rank $2$ coefficients are bipartite.
+\end{theorem}
+\end{samepage}
+
+\begin{proof}
+Start with $12$ coordinate lines labeled $A,B,C_0,\ldots,C_3,D_0,\ldots,D_2,E_0,\ldots,E_2$, in that order. Write $C,D,E$ for the respective sets. Use the skew matrix $S$ with entries one on the arrows
+$$A\to B,\qquad B\to C_i,\qquad C_i\to A\qquad(0\le i\le3),$$
+minus one on the reverse arrows and zero elsewhere. Its image has dimension $2$, since the $C_i$ rows are equal and their common row is minus the sum of the $A,B$ rows. There are $9$ arrows. The nonzero eigenvalues are therefore $\pm3i$, by the squared Hilbert-Schmidt norm. Thus $iS/3$ is a Hermitian unitary on its image.
+
+We want $10$ orthonormal vectors in the kernel of $S$. To interchange such a vector with a new coordinate, keeping the modulus $1/3$ on every occupied entry, we need exactly $9$ nonzero components, all of modulus $1/3$. The following choice uses signs only.
+
+Let $H$ be the last $3$ columns of the $4\times 4$ Walsh matrix with initial column one, and set $R=2\mathbb I-3I_3$ where $\mathbb I$ is the matrix of ones of the indicated size. We have
+$$H^tH=4I_3,\qquad HH^t=4I_4-\mathbb I,\qquad RR^t=9I_3.$$
+Write $H_i,R_j$ for rows, $H^j$ for column $j$ written as a row, and $e_i,e_j$ for coordinate rows of lengths $4$ and $3$ respectively. Form $10$ rows on the $12$ coordinates, in the order $A,B,C,D,E$ as follows.
+$$\begin{aligned}
+f_i&=(1,1,e_i,H_i,H_i) &&(0\le i\le3),\\
+g_j^\pm&=\left(0,0,H^j,\frac{-e_j\pm R_j}{2},\frac{-e_j\mp R_j}{2}\right) &&(0\le j\le2).
+\end{aligned}$$
+All have exactly $9$ nonzero entries, each a sign. They are orthogonal to the rows of $S$ since the entries at $A,B$ and the sum over $C$ agree. Their Gram matrix is $9I_{10}$. Indeed the $f$ rows give $2\mathbb I+I_4+2HH^t$, the mixed products are $H_{ij}-H_{ij}$, and the product of rows with indices $(j,s),(l,t)$ in the second list is
+$$4\delta_{jl}+\frac12(\delta_{jl}+9st\delta_{jl})$$
+for $s,t=\pm1$. Divide the $10$ rows by $3$ and transpose them into unit vectors. Interchange each with its own new coordinate vector, called its center. Together with $iS/3$, these are $11$ Hermitian rank $2$ coefficients on $22$ dimensions. Their planes are mutually orthogonal and fill the space. Each nonzero matrix entry has modulus $1/3$.
+
+For the supports consider the graph with the $9$ unoriented edges of $S$ and the edges from each center to the $9$ coordinates of its row. It is simple and regular of degree $9$. Indeed each $C_i$ has $2$ neighbors from $S$, one from the first list and $6$ from the second. Each $D_j,E_j$ occurs in all the $f$ rows and $5$ of the $g$ rows, and each of $A,B$ has $5$ neighbors from $S$ and $4$ from the first list.
+
+We use $21$ blocks by giving the center of $g_0^-$ and the coordinate $D_0$ the same block label. They are nonadjacent because the $D_0$ entry there is zero. Their neighbor sets are disjoint, consisting respectively of old coordinates and centers. Thus the resulting graph on the labels is simple, with $99$ edges, one vertex of degree $18$ and $20$ of degree $9$. It has a proper coloring with $4$ colors. Give $A,D_0$ the first color, $B$ and the other $D,E$ coordinates the second, the $C_i$ the third and the remaining centers the fourth. The center sharing the $D_0$ label sees only the second and third colors.
+
+Now take $m$ blocks of $m$ sites, using extra isolated labels when $m>21$. Split each block into $3$ sets of $k$ sites indexed by $\mathbb F_3$. For each $(x,y)\in\mathbb F_3^2$, choose one of these $3$ sets at every nonisolated block, by evaluating the form assigned to its color from the list
+$$x,\qquad y,\qquad x+y,\qquad x-y.$$
+For instance, on blocks of the first and third colors, to visit sets $u,v$ we take $x=u$, $y=v-u$. Any $2$ distinct forms on the list are linearly independent modulo $3$. Thus the $9$ choices visit every pair of sets once on each edge.
+
+In each of the $9$ copies replace a coordinate vector by a unit Fourier vector on its chosen set of $k$ sites, extended by zero, with nonzero frequency. For an ordinary label, each set is used $3$ times, so use frequencies $1,2,3$ once each. For the label used twice, use these $3$ frequencies for $D_0$ and frequencies $4,5,6$ for its additional center. This is possible since $k\ge7$. All $198$ vectors are mutually orthogonal and orthogonal to all block constants, including the $2$ vectors on the same set in each copy at the repeated label.
+
+If $W$ has the replacement vectors of one copy as columns, replace each of its $11$ matrices $T$ by $WTW^*$. A matrix unit at $(i,j)$ becomes the outer product of columns $i,j$ of $W$. Since the graph on labels is simple, each edge gives one pair of rectangles on the selected sets, with entries of modulus $1/(3k)=1/m$. These rectangles partition both block squares for every edge across the $9$ copies. The tripartite coefficient now has the stated part sizes. Each interchange has support sizes $k,9k$, since the $9$ sites of its row at the coordinate level have distinct block labels.
+
+It remains to fill pairs of blocks corresponding to nonedges. At a block of degree $d=0,9,18$ the vectors already used span the first $d/3$ nonconstant Fourier modes separately on each of the $3$ sets. Their orthogonal complement has a flat basis on the whole block. Take the unused Fourier modes including the constant mode, tensoring each with the $3$ Fourier vectors on the set labels. After reserving the block constant this leaves $m-1-d$ vectors, precisely the number of nonneighbors other than the block itself. Assign one vector to each and interchange the $2$ assigned vectors for each missing pair. Add the rank $1$ projections onto the block constants. The planes and lines are mutually orthogonal with disjoint entry supports covering every cell. Assigning one free phase to each gives the extremal torus.
+\end{proof}
+
+The calculation in \texttt{tripartite.py} checks the signed matrices and the support construction by integers. The proof uses only Fourier orthogonality and the identities above.
+
+\subsection*{A lower bound before lifting}
+
+Why did we need so many blocks? At the last step each coordinate must fit $9$ orthogonal vectors into the complement of the constant on its block. Thus $2$ coordinates cannot share a block for $m\le18$. We first bound the number of coordinates needed before this replacement, allowing complex entries and both possible sizes of rectangular interchanges.
+
+\begin{samepage}
+\begin{proposition}\label{smallmodel}
+Suppose a coordinate space of dimension $t$ is the orthogonal sum of the planes of rank $2$ coefficients with disjoint entry supports, zero diagonal and nonzero entries of modulus $1/3$. Each coefficient is unitary on its plane and zero on the complement. Suppose exactly one coefficient is tripartite. Then $t\ge20$.
+\end{proposition}
+\end{samepage}
+\begin{proof}
+The argument of Section 2 gives part sizes $1,1,4$ for the tripartite plane and $1,9$ or $3,3$ for the others, by factoring or solving the edge count $9$. The graph of all the supports has degree $9$ everywhere, by summing the squared row norms. Denote the $2$ singletons by $A,B$ and the $4$ other sites by $C$. As for $S$ above, after adjusting phases any vector $x$ orthogonal to the tripartite plane satisfies
+$$x_A=x_B=\sum_{i\in C}x_i.$$
+Each bipartite side gives such a vector, scaled to modulus $1$ on its support. A side meeting $A$ thus contains $B$ and meets $C$. There are $4$ more edges at $A$. A $3$-site side through $A$ would account for $3$ of them, leaving a $9$-site side through $A$. Their scalar product cannot vanish, since the $2$ terms from $A,B$ agree and there is at most one further term. Consequently $4$ $9$-site sides pass through $A$. Call their vectors $f_1,\ldots,f_4$.
+
+Write $c$ for the number of further $9$-site sides, with vectors $g_j$, and $h$ for the number of interchanges between triples. Each of the $4+c$ singleton sides occupies a coordinate unavailable to any other plane by orthogonality. Removing these and $A,B$ leaves $n=4+c+2h$ sites, namely $C$ and a set $D$ of $c+2h$ others, since $t=10+2c+2h$. For $i$ in these $n$ sites let $a_i,b_i,y_i$ count the $f$ vectors, $g$ vectors and triple sides there. The degrees give
+$$a_i+b_i+3y_i=\begin{cases}7&i\in C,\\9&i\in D.\end{cases}$$
+Indeed the tripartite plane already accounts for $2$ edges at each site of $C$.
+
+Suppose $t\le18$, so $c+h\le4$. We have $n\ge7$ from the $f$ vectors and $n\ge9$ if $c>0$ from the $g$ vectors. This excludes $h=0$. For $h=1$ we need $c=3$ and $n=9$. Each site of $D$ lies in a triple by the degrees, so the $2$ triples use exactly one site of $C$, impossible by the zero sum on $C$.
+
+For $h\ge2$, every site belongs to a triple since $4+c<7$. $2$ triples cannot meet in exactly one site by orthogonality. If $X$ meets $Y$ and $Y$ meets $Z$, then $X$ and $Z$ each occupy at least $2$ of the $3$ sites of $Y$, and hence meet. Thus the triples split into classes, $2$ triples being in the same class precisely when they meet. Form a graph on the classes, joining the $2$ classes of each interchange. It is simple, since $2$ edges between the same classes would repeat an entry. A class of degree $1$ uses $3$ sites, and one of degree $2$ uses $3$ or $4$. A triple cannot contain exactly one site of $C$.
+
+For $h=4$ we have $c=0$ and $n=12$. Simplicity requires at least $4$ classes, hence exactly $4$, each on $3$ sites. At degree $1$ every site of the class needs at least $4$ $f$ vectors, hence belongs to $C$. In a degree $3$ class the $3$ vectors fill its $3$ coordinates. At degree $2$ the remaining restrictions of all vectors orthogonal to the $2$ triple vectors are proportional to a flat vector, since the orthogonal complement has projection with diagonal $1/3$. Thus such a class cannot mix $C$ and $D$, for a row of the skew matrix supported on $C$ after restriction would have a zero there. The same conclusion holds for degree $3$ by exhaustion. This contradicts $|C|=4$.
+
+For $h=3$ we have $n=10$ or $11$, hence $3$ classes forming a triangle. If $n=10$ their sizes are $3,3,4$. The $2$ sites of multiplicity $1$ in the last class must lie in $C$ since $c=0$. The $2$ classes of size $3$ are each entirely in $C$ or entirely in $D$ as above. Thus all $4$ sites of the last class are in $C$. If $n=11$ the sizes are $3,4,4$. Again the $4$ sites of multiplicity $1$ are in $C$, leaving just one site of $C$ in each triple of a $4$-site class, impossible.
+
+We record a useful identity on any $4$-site class of degree $2$. Denote its shared sites by $u,v$ and the $2$ others by $p,q$. For any vector $x$ orthogonal to both triple vectors,
+$$2(|x_u|^2+|x_v|^2)=|x_p|^2+|x_q|^2.$$
+Indeed, scale the $2$ triple vectors to modulus $1$ on their supports. Restricted to the shared sites, they are orthogonal of squared norm $2$. The scalar products with $(x_u,x_v)$ have moduli $|x_p|,|x_q|$ by the orthogonality equations. The identity follows by Parseval. In the remaining case $h=3,n=10$ apply this to the $f$ vectors. Each has sum of modulus $1$ on $C$, and hence meets the class. Therefore both $p,q$ occur in every $f$, whereas each of $u,v$ occurs only once by the degrees. The identity allows a single shared site and both $p,q$ in a vector, but every vector must use at least one shared site, again impossible.
+
+Finally $h=2$ requires $n\ge9$, hence $c=1$ or $2$. The $3$ classes form a path. If $c=1$, the $6$ sites of multiplicity $1$ would all be in $C$. Thus $c=2$, $n=10$, and the middle class has $4$ sites. Each $g$ misses one site among the $10$, which cannot be in this class by the identity. Applying the identity to the indicator of $C$, orthogonal to both triples, shows that the middle class contains zero, $3$ or $4$ sites of $C$. $3$ would leave a single site in an outer triple. $4$ would put both outer triples in $D$, requiring all $6$ vectors $f,g$ at each outer site by the degrees, impossible since each $g$ misses one.
+
+Hence both outer triples contain $2$ sites of $C$ and one of $D$. The latter belongs to every $g$. On the $2$ $C$ sites the triple vector has opposite entries. Orthogonality therefore makes the difference of the $2$ $g$ entries have modulus $1$. In the triple where $g$ misses a site their sum has modulus $1$, and in the other it has modulus $\sqrt3$. They cannot cancel, contrary to the zero sum on $C$. This finishes the proof.
+\end{proof}
+
+\begin{samepage}
+\begin{corollary}
+For lifts by $9$ copies of a model as in Proposition~\ref{smallmodel}, with a fixed assignment of its coordinates to blocks and orthogonal replacements on sets of $m/3$ sites perpendicular to the block constants, the least possible side is $21$.
+\end{corollary}
+\end{samepage}
+\begin{proof}
+For $m\le18$ a block cannot receive $2$ coordinates, since this would require $18$ orthogonal vectors perpendicular to the constant. Thus $m\ge t\ge20$, a contradiction. Theorem~\ref{tripartite} attains the next multiple of $3$.
+\end{proof}
+
+The assignment may instead vary from copy to copy. The following obstruction does not require a common partition of a block into $3$ sets.
+
+\begin{samepage}
+\begin{proposition}\label{varyingcopies}
+Take $9$ models as in Proposition~\ref{smallmodel}, of dimensions $t_1,\ldots,t_9$. Replace each coordinate by a unit vector flat on $m/3$ sites of one block, all replacements mutually orthogonal and perpendicular to the block constants. Suppose the resulting edge rectangles are disjoint and cover whole pairs of blocks. Then
+$$\sum_{j=1}^9 t_j\le m(m-3).$$
+In particular $m\ge15$. Equality at $m=15$ requires $9$ models of dimension $20$ and a graph of uncovered block pairs regular of degree $2$. For the model of Theorem~\ref{tripartite} we have $m\ge18$ even with varying assignments.
+\end{proposition}
+\end{samepage}
+\begin{proof}
+At a block meeting $d$ covered block pairs, each physical site is in exactly $d/3$ replacement supports. Indeed each occurrence contributes $9$ disjoint sets of $m/3$ neighbours by regularity of the model. Hence $3$ divides $d$, and counting incidences gives precisely $d$ replacements in that block. Thus $d\le m-3$. Sum over blocks and use $t_j\ge20$. For $m=15$ all inequalities must be equalities. For $9$ copies of dimension $22$ the sum is $198$, excluding $m=15$ as well.
+\end{proof}
+
+\section{The first square orders}
+
+For the simplest construction take in each block $i$ an orthonormal basis $g_{ij}$ indexed by the blocks $j$, with $g_{ii}$ the normalized constant vector. Suppose every vector is flat on its block. Assign a phase to each constant and interchange $g_{ij}$ with $g_{ji}$, with the same phase on the $2$ arrows. In formulas,
+$$U_z=\sum_i z_{ii}g_{ii}g_{ii}^*+\sum_{i<j}z_{ij}(g_{ij}g_{ji}^*+g_{ji}g_{ij}^*).$$
+The local bases are normalized Hadamard matrices. They can be chosen independently, and need not be Fourier matrices. The ordinary signed Fourier construction is obtained by the corresponding choice of characters.
+
+\begin{samepage}
+\begin{theorem}
+For $m=2,3$, every extremal torus has this form after a simultaneous permutation and diagonal conjugation, and a change of the origins of the phase variables.
+\end{theorem}
+\end{samepage}
+
+\begin{proof}
+A part that meets a block fills it, by Section 3. Thus every part size is a multiple of $m$, and the count in Section 2 forces exactly $2$ parts of size $m$. Every pair of blocks supports one plane. At a fixed block the $m-1$ vectors of these planes are orthogonal to each other and to the constant. With the constant they give the required basis.
+\end{proof}
+
+For $m=3$ this also describes the possible local bases explicitly. $3$ unit phases of sum zero are, up to a common factor, the $3$ cube roots of unity. Once one nonconstant column is chosen, the remaining line is determined. This explains why order $9$ gives little warning of the extra geometry at the next square.
+
+\subsection*{6 rectangle pairs in order 16}
+
+An interchange of vectors supported on $A,B$ occupies exactly the rectangles $A\times B$ and $B\times A$. Call these together a rectangle pair. For $m=4$ we can have a vector supported on half a block, so it is worth doing the count again.
+
+\begin{samepage}
+\begin{theorem}
+Each extremal torus in order $16$ is obtained by partitioning the off-diagonal blocks into $6$ rectangle pairs, of shapes $4\times 4$ or $2\times 8$. The $2$ sides of each pair carry flat unit vectors. On each diagonal block met by a side the vector has sum zero. The $12$ vectors must be mutually orthogonal. Conversely any such data give an extremal torus.
+\end{theorem}
+\end{samepage}
+
+\begin{proof}
+Every nonempty intersection with a block has size $2$ or $4$. Thus all part sizes are even. For $3$ parts the count $ab+bc+ca$ is $12$ at $(2,2,2)$ and at least $20$ at the next possible sizes. It cannot be $16$. For $2$ parts the possible even factorizations of $16$ give just the stated shapes. The assertion follows from the rank $2$ description and its converse.
+\end{proof}
+
+The remaining orthogonality condition is restrictive. On an intersection of size $2$ the $2$ entries are opposite. On one of size $4$ they form $2$ opposite pairs, since $4$ unit complex numbers adding to zero are the vertices of a parallelogram centered at zero, allowing coincidences. $2$ sides belonging to different planes cannot meet at just one site. If one side has size $2$, every other side therefore contains both its sites or neither. When it contains both, the $2$ entries of its vector there must agree.
+
+\begin{samepage}
+\begin{proposition}
+At a given site let $a$ count occurrences on the short side of a $2\times 8$ pair, $b$ those on the long side, and $c$ those on a side of a $4\times 4$ pair. Then
+$$4a+b+2c=6.$$
+In particular $a\le1$ and $b$ is even.
+\end{proposition}
+\end{samepage}
+
+\begin{proof}
+The row has $12$ off-block cells. These are partitioned into sets of sizes $8,2,4$ according to the $3$ types. Divide by $2$.
+\end{proof}
+
+For comparison, when $m=5$ every plane is again bipartite. $3$ parts would have smallest size $2$, since $3\cdot3^2>25$. This gives $(b+2)(c+2)=29$, impossible. The $2$ sides have size $5$ and may a priori split as $2+3$ across blocks. When $m=6$, the counts alone allow triples $(2,2,8)$ and $(2,3,6)$. Proposition~\ref{couplers} gives a further condition in both cases.
+
+\section{Several tori through one real point}
+
+In order $16$ the rectangles of sizes $4\times 4$ and $2\times 8$ have the same area. To pass from one shape to the other we use the elementary change of basis given by the Fourier matrix of order $2$.
+
+Consider the torus obtained by interchanging the flat basis vectors $g_{ij}$ and $g_{ji}$ of blocks $i,j$ with a common phase. In one block $A$ take $2$ vectors $u=g_{AB},v=g_{AC}$ with different partners $x=g_{BA},y=g_{CA}$. Suppose $v/u$ takes only the values $1,-1$ on $A$. These columns of the local Hadamard matrix form what Goyeneche \cite{er} calls an ER pair. Orthogonality gives each value on half the sites. Put
+$$u_\pm=\frac{u\pm v}{\sqrt2},\qquad x_\pm=\frac{x\pm y}{\sqrt2}.$$
+The vectors $u_\pm$ are flat on complementary halves of $A$, while $x_\pm$ are flat on $B\cup C$.
+
+\begin{samepage}
+\begin{proposition}
+Replacing $(u,x),(v,y)$ by $(u_+,x_+),(u_-,x_-)$ gives another extremal commuting torus through the original point with all phases one. The new rectangles have sizes $m/2$ by $2m$.
+\end{proposition}
+\end{samepage}
+
+\begin{proof}
+The $2$ basis changes preserve orthogonality, and the new rectangles fill exactly the same cells. At phases one we have
+$$u_+x_+^*+u_-x_-^*=ux^*+vy^*.$$
+Taking the adjoint accounts for the opposite rectangles. This proves equality at that point.
+
+To see where the families separate, give the $2$ new interchanges phases $z,w$. The part in the rows of $A$ and columns of $B\cup C$ becomes
+$$z u_+x_+^*+w u_-x_-^*
+=\frac{z+w}{2}(ux^*+vy^*)+\frac{z-w}{2}(uy^*+vx^*).$$
+The crossed terms vanish for $z=w$ and are present as soon as the phases differ.
+\end{proof}
+
+For a concrete picture in order $16$ start with $4$ blocks $A,B,C,D$. In $A$ the new orthonormal basis besides the constant can be taken to be
+$$f_1=\frac{(1,-1,0,0)}{\sqrt2},\quad f_2=\frac{(0,0,1,-1)}{\sqrt2},\quad f_3=\frac{(1,1,-1,-1)}{2}.$$
+Use Walsh bases on the other $3$ blocks. The $6$ pairs are
+$$\left(f_1,\frac{g_{BA}+g_{CA}}{\sqrt2}\right),\quad \left(f_2,\frac{g_{BA}-g_{CA}}{\sqrt2}\right),\quad (f_3,g_{DA})$$
+and $(g_{BC},g_{CB}),(g_{BD},g_{DB}),(g_{CD},g_{DC})$. The old basis in $A$ used $(f_1+f_2)/\sqrt2,(f_1-f_2)/\sqrt2$ instead of $f_1,f_2$.
+
+\subsection*{4 tori at one point}
+
+For a full phase torus call $2$ cells equivalent if the quotient of their entries is constant over the entire torus. This only uses the set of matrices, and is thus independent of any bijective reparametrization. The classes are exactly the coefficient supports, since the variables are independent.
+
+\begin{samepage}
+\begin{lemma}
+For each class count the number of rows it meets. The multiset of these numbers is invariant under fixed row and column permutations and fixed row and column phases.
+\end{lemma}
+\end{samepage}
+
+\begin{proof}
+The quotient changes by a constant and the set of rows is permuted. Both assertions also hold after restricting the torus to a nonempty open subset, since distinct characters cannot become proportional there.
+\end{proof}
+
+This is a more restrictive equivalence than in \cite{families}, where phases can be chosen continuously as functions of the parameter. In that setting a quotient of $2$ cells in different rows can acquire an arbitrary phase factor.
+
+\begin{samepage}
+\begin{theorem}
+In order $16$ one can realize $0,2,4,6$ classes meeting $10$ rows, with all $4$ tori passing through a common real point.
+\end{theorem}
+\end{samepage}
+
+\begin{proof}
+Use Walsh vectors in all $4$ blocks. Divide the $6$ edges of the complete graph on the blocks into the following $3$ pairs
+$$\{AB,AD\},\qquad\{BC,BD\},\qquad\{CA,CD\}.$$
+Each pair has a common end at which the $2$ vectors have ratio $\pm1$. The $3$ changes use disjoint sets of basis vectors, even though they may involve the same physical block. Their cell sets are disjoint too. Perform the first $k$ changes, $0\le k\le3$.
+
+All $4$ constant coefficients meet $4$ rows each. Each unchanged edge meets $8$ rows. Each new pair of vectors gives one coefficient meeting $2+8=10$ rows. Thus exactly $2k$ classes meet $10$ rows. All the tori contain the original real matrix and the lemma separates them.
+\end{proof}
+
+The program \texttt{swaps.py} verifies the $4$ decompositions by integer matrix multiplication. It also checks coincident base points entry by entry.
+
+\subsection*{Larger real bases}
+
+Suppose there is a real Hadamard matrix of order $m\ge4$. Normalize one column to be constant and use this matrix in every block. The ratio condition above now holds at every vertex for any $2$ incident edges. We can make many changes independently. Sz\"oll\H osi \cite{sz} proved that every real Hadamard matrix of order at least $4$ admits an affine deformation. Here we count distinct commuting tori through a single real matrix of order $m^2$.
+
+\begin{samepage}
+\begin{lemma}
+The edges of a finite connected graph can be grouped into pairs having a common end, leaving at most one edge unused.
+\end{lemma}
+\end{samepage}
+
+\begin{proof}
+Choose a rooted spanning tree. Assign every edge outside the tree to one of its ends. Process the nonroot vertices from the leaves upwards. At each vertex assign the edge to its parent either to the vertex itself or to the parent so that the vertex finishes with an even number of assigned edges. Only the root can have odd parity at the end. Pair the edges assigned to each vertex.
+\end{proof}
+
+\begin{samepage}
+\begin{theorem}
+If a real Hadamard matrix of order $m\ge4$ exists, there are at least
+$$1+\left[\frac{m(m-1)}4\right]$$
+inequivalent extremal affine tori of order $m^2$ through one real point, under the fixed equivalence just described.
+\end{theorem}
+\end{samepage}
+
+\begin{proof}
+Apply the lemma to the complete graph on the $m$ blocks. For every initial segment of the resulting list perform the changes of basis above. The $3$ possible row counts are $m,2m,5m/2$, and the multiplicity of the last one is twice the length of the initial segment.
+\end{proof}
+
+In particular this works for all $m=2^r$, $r\ge2$. We use the iterated order $2$ construction of Sylvester \cite{syl}. Write $G=\mathbb Z_2^r$ and label the sites by $(i,a)$ in $G^2$. The choice
+$$g_{ij}(a)=\frac{1}{\sqrt m}(-1)^{\langle a,i+j\rangle}$$
+in block $i$ gives at the common point the unnormalized entry $(-1)^{\langle a+b,i+j\rangle}$. After multiplying rows and columns by signs, this is a Fourier matrix. Thus even a Fourier point can belong to many inequivalent extremal families.
+
+For any of these real constructions the number of matrices whose entries, after undoing the normalization, are $q$th roots of unity is $q^s$ for even $q$. Indeed each of the $s$ variables independently takes exactly $q$ possible values. Dividing by the common scalar gives $q^{s-1}$. This count does not distinguish the $4$ families in order $16$.
+
+\section{Hermitian points}
+
+We now leave the affine setting. Suppose a $C^1$ manifold of commuting flat unitaries contains a Hermitian point up to phase. Remove the phase from the entire family. Fix a common orthonormal eigenbasis $V$ and write
+$$U_0=V\operatorname{diag}(\varepsilon_a)V^*,\qquad \varepsilon_a\in\{1,-1\}.$$
+Write $p_{ia}=|V_{ia}|^2$. The diagonal entry $c_i=(U_0)_{ii}=\sum_a\varepsilon_a p_{ia}$ is real and has modulus $1/\sqrt N$, so $c_i=\pm1/\sqrt N$. The signs need not be the same. Take arguments of the eigenvalues relative to their initial signs. The tangent space is then a real subspace $T$ of $\mathbb R^N$.
+
+Along a curve through $U_0$ the velocity of each diagonal entry is purely imaginary. Thus the usual first derivative test for constancy of its modulus gives $0=0$. We can nevertheless extract a quadratic relation on $T$ using only first derivatives.
+
+\begin{samepage}
+\begin{lemma}
+Every tangent vector $x\in T$ satisfies
+$$\left(\sum_a\varepsilon_a p_{ia}x_a\right)^2=c_i\sum_a\varepsilon_a p_{ia}x_a^2$$
+at each physical site $i$.
+\end{lemma}
+\end{samepage}
+
+\begin{proof}
+Choose a curve with eigenvalues $\varepsilon_a e^{i\theta_a(t)}$, where $\theta_a(t)=tx_a+o(t)$. The squared modulus of diagonal entry $i$ is
+$$\sum_{a,b}\varepsilon_a\varepsilon_b p_{ia}p_{ib}\cos(\theta_a(t)-\theta_b(t)).$$
+Subtract the value at zero and divide by $t^2$. Since $(1-\cos u)/u^2$ tends to $1/2$, we obtain
+$$0=\frac12\sum_{a,b}\varepsilon_a\varepsilon_b p_{ia}p_{ib}(x_a-x_b)^2
+=c_i\sum_a\varepsilon_a p_{ia}x_a^2-\left(\sum_a\varepsilon_a p_{ia}x_a\right)^2.$$
+In particular we never need a $2$nd derivative of the curve.
+\end{proof}
+
+The signs in this identity occur in $2$ places. The sign of $c_i$ refers to a row of the matrix. The sign $\varepsilon_a$ refers to a column of the eigenbasis. We say that row $i$ sees column $a$ if $V_{ia}\ne0$. Let us first keep the negative eigenvalues fixed to first order.
+
+\begin{samepage}
+\begin{theorem}\label{hermitian-bound}
+Let $T$ be the tangent space at a Hermitian point $U_0$ of a $C^1$ manifold of pairwise commuting flat unitaries. In the eigenvalue coordinates put $K=\{x\in T:x_a=0\text{ if }\varepsilon_a=-1\}$. Then
+$$\dim K\le \frac{q}{\sqrt N},\qquad \dim T\le\frac{N+\sqrt N}{2},$$
+where $q$ counts the positive diagonal entries of $U_0$.
+\end{theorem}
+\end{samepage}
+
+\begin{proof}
+At a negative site the right side of the lemma is nonpositive on $K$, so every visible coordinate of $K$ vanishes there. At a positive site the functional $\sum_a p_{ia}x_a$ is injective on the space of restrictions to the visible coordinates. Indeed a zero forces their weighted sum of squares to vanish. Consequently the restrictions have dimension at most one.
+
+Choose $\dim K$ coordinate evaluations forming a basis of $K^*$. Their columns in $V$ have disjoint supports, since $2$ visible at the same site would restrict to dependent functionals. Those supports lie entirely among the $q$ positive sites. Every unit eigenvector $v$ of a flat unitary satisfies
+$$\|v\|_\infty\le\frac{\|v\|_1}{\sqrt N}\le\frac{|\operatorname{supp}v|}{\sqrt N}\|v\|_\infty.$$
+Counting sites proves the first inequality.
+
+The trace of $U_0$ equals $(2q-N)/\sqrt N$. Its negative multiplicity is therefore $(N-(2q-N)/\sqrt N)/2$. Projection of $T$ onto these negative coordinates has kernel $K$, so
+$$\dim T\le\frac{q}{\sqrt N}+\frac12\left(N-\frac{2q-N}{\sqrt N}\right)=\frac{N+\sqrt N}{2}.$$
+The dependence on the number of positive diagonal entries has disappeared.
+\end{proof}
+
+\section{Equality at a point}
+
+At a square order there is a geometric consequence of equality in the preceding proof. We call an eigenvector minimal when its support has exactly $m=\sqrt N$ elements.
+
+\begin{samepage}
+\begin{corollary}\label{sign-supports}
+Suppose a $C^1$ manifold of pairwise commuting flat unitaries of order $m^2$ has dimension $m(m+1)/2$ and contains a Hermitian point $U_0$. Then the number of positive diagonal entries of $U_0$ is divisible by $m$. In every common eigenbasis some $m$ minimal columns have disjoint supports partitioning the physical sites. Each support has constant diagonal sign.
+\end{corollary}
+\end{samepage}
+
+\begin{proof}
+The kernel bound of Theorem~\ref{hermitian-bound} must be an equality. The chosen columns therefore fill all positive sites with supports of size $m$. Apply the same proof at $-U_0$ to fill the negative sites. The equality case of the maximum coordinate estimate also gives constant modulus on each support.
+\end{proof}
+
+The equality case also determines the entire submatrix on each of these supports. Indeed, if $v$ is a common eigenvector supported on $B$ of size $m$, the compression $U_B$ has $m^2$ entries of modulus $1/m$. Thus it has Hilbert-Schmidt norm $1$. The single unit vector $v$ already accounts for this whole norm, since $U_Bv$ is a phase times $v$.
+
+\begin{samepage}
+\begin{proposition}
+For each minimal column $v$ given by Corollary~\ref{sign-supports}, the compression of every member of the family to the support of $v$ is a phase times $vv^*$.
+\end{proposition}
+\end{samepage}
+
+\begin{proof}
+Complete $v$ to an orthonormal basis of the coordinate space on $B$. The sum of the squared norms of the images of the basis vectors by $U_B$ is $1$. All vectors except the first must therefore be killed by $U_B$.
+\end{proof}
+
+Once these $m$ lines have been removed, the remaining operator vanishes on each diagonal block. For a residual eigenvector $v$, keep from $vv^*$ just the diagonal blocks. We call this list the signature of $v$. For instance, if $x,y$ are unit vectors on different blocks, the vectors $(x+y)/\sqrt2$ and $(x-y)/\sqrt2$ have identical signatures. Their projections differ only on the $2$ opposite rectangles, exactly as required for an interchange.
+
+We have to prove $2$ things. The cancellation on the diagonal blocks must group the eigenvectors in pairs of identical signatures. Then the contribution of each pair must occupy its own set of entries off the diagonal blocks.
+
+\begin{samepage}
+\begin{theorem}\label{tangentplanes}
+Let $\mathcal M$ be a commuting $C^1$ manifold of flat unitaries of order $m^2$ and dimension $m(m+1)/2$. At any Hermitian point $U_0$ of $\mathcal M$ there is a unique extremal affine torus through $U_0$ having the same tangent space as $\mathcal M$. It commutes with the whole family. In the common eigenbasis, the residual columns pair off with opposite signs. The rank $1$ projections of the $2$ columns in a pair agree after compression to each diagonal block. No other residual columns have this property.
+\end{theorem}
+\end{samepage}
+
+\begin{proof}
+After deleting the $m$ minimal columns, the remaining operator at $U_0$ has zero diagonal blocks and hence trace zero. Thus $n=\binom m2$ columns remain of each sign. Write $K_a^+,K_b^-$ for their signatures, each of total trace $1$.
+
+Let $x,y$ be the residual phase velocities for the $2$ signs along a curve through $U_0$. The residual diagonal blocks vanish along the curve. Taking skew-Hermitian parts to first order and Hermitian parts to $2$nd order, using $\cos(tx+o(t))=1-t^2x^2/2+o(t^2)$, gives
+$$\sum_a x_a K_a^+=\sum_b y_b K_b^-,\qquad \sum_a x_a^2 K_a^+=\sum_b y_b^2 K_b^-.$$
+Taking traces in the second identity gives $\|x\|=\|y\|$. The space of pairs $(x,y)$ has dimension at least $n$ since we deleted only $m$ coordinates. Projection onto $x$ is injective by equality of norms, hence onto $\mathbb R^n$. Thus $y=Ox$ for an orthogonal matrix $O$. The kernel of the map onto $(x,y)$ has dimension $m$, so the minimal velocities are free.
+
+For any real linear functional $f$ on lists of Hermitian blocks we obtain
+$$\operatorname{diag}(f(K_a^+))=O^t\operatorname{diag}(f(K_b^-))O.$$
+Multiplying on the left by $O$ and looking at entry $(b,a)$ gives
+$$O_{ba}\big(f(K_a^+)-f(K_b^-)\big)=0.$$
+Since the functionals separate points, $O$ can mix only identical signatures. By orthogonality each signature occurs equally often, say $r$ times, for either sign. The trace of the first identity shows that $O$ fixes the vector of ones, also on each class of identical signatures.
+
+Flatness will show that each class accounts for whole entries of $U_0$. Fix a class, vary its positive velocities freely and use $O$ for the restriction giving its negative velocities.
+
+Write $P_a,Q_b$ for the positive and negative rank $1$ projections in a class, and set
+$$T=\sum_a P_a-\sum_b Q_b,\qquad D(x)=\sum_a x_aP_a-\sum_b (Ox)_bQ_b.$$
+All other phase velocities can be set to zero. At a cell $(i,j)$ write $u=(U_0)_{ij}$ and define
+$$p_a=\frac{(P_a)_{ij}}{u},\qquad q_b=\frac{(Q_b)_{ij}}{u},\qquad l=p-O^tq.$$
+The velocity at this entry, divided by $u$, is $i l^t x$. It is purely imaginary for every real $x$ by flatness, so $l$ is real. For the $2$nd order identity average the squared moduli at $(i,j)$ and $(j,i)$. Hermitian symmetry of each projection and of $U_0$ cancels all sine terms, leaving only cosines of argument differences. Thus the same expansion as in Section 6 gives
+$$ll^t=\operatorname{diag}(\operatorname{Re}p)-O^t\operatorname{diag}(\operatorname{Re}q)O.$$
+In particular
+$$\|l\|^2=\operatorname{Re}\left(\frac{T_{ij}}{u}\right),\qquad l^t\mathbb I=\frac{T_{ij}}{u},$$
+where $\mathbb I$ is the column of ones. Thus $T_{ij}/u$ is real. Evaluating the quadratic form at $\mathbb I$ and using $O\mathbb I=\mathbb I$ gives $(T_{ij}/u)^2=T_{ij}/u$. Each class therefore contributes either zero or the whole entry. The supports are disjoint since the contributions sum to the residual matrix.
+
+To see that a class contains just one pair, we count the nonzero entries in a row of $T$.
+
+Write $w_i$ for the common squared modulus at site $i$ of the columns in our class. For $T_{ij}\ne0$ we have $\|ll^t\|=1$. The entries of both $p$ and $q$ have modulus $m\sqrt{w_iw_j}$. Comparing operator norms therefore gives
+$$1\le 2m\sqrt{w_iw_j}.$$
+Choose $i$ with $w_i>0$. Since $(T^2)_{ii}=2rw_i$, row $i$ has $2rm^2w_i$ occupied cells. None is on the diagonal. Consequently
+$$1>\sum_{j:T_{ij}\ne0} w_j\ge\frac{2rm^2w_i}{4m^2w_i}=\frac r2.$$
+Thus $r=1$. The orthogonal map on each class is the identity. Each resulting difference of projections is a rank $2$ coefficient with independent phase velocity. Together with the minimal lines they give the required affine torus by disjointness and orthogonality. An affine germ in entry arguments is determined by its tangent space and its point, and the full phase torus here is its exponential image. This proves uniqueness.
+\end{proof}
+
+There is a simple test for passing from these infinitesimal facts to the family itself. For each plane $e$ write $T_e$ for its Hermitian coefficient at $U_0$ and $P_e=T_e^2$ for the orthogonal projection onto it. Write $K_e$ for the list of diagonal blocks of $P_e$. The $2$ eigenvectors of opposite signs on this plane have the same signature, so the compression of $P_e$ to a block $B$ has rank at most one. Let $w_e(B)$ be its trace.
+
+On $e$ a matrix in the family has $2$ eigenvalues, say $\lambda,\mu$. Its restriction is $a_eP_e+b_eT_e$, where $a_e=(\lambda+\mu)/2$ and $b_e=(\lambda-\mu)/2$. Membership in the torus means exactly that the eigenvalues stay opposite on every plane, or equivalently that every $a_e$ vanishes.
+
+\begin{samepage}
+\begin{theorem}\label{halfmass}
+At a Hermitian point $U_0$ of a commuting $C^1$ manifold attaining the square bound, suppose that each plane of the tangent torus satisfies $w_e(B)\ge1/2$ on at least one block $B$, allowed to depend on the plane. The smooth extremizer then agrees locally at $U_0$ with the affine torus of Theorem~\ref{tangentplanes}. If the inequalities are strict, the whole commuting family lies in this torus.
+\end{theorem}
+\end{samepage}
+
+\begin{proof}
+On the plane $e$ each member of the family has the form $a_eP_e+b_eT_e$, with $|a_e|^2+|b_e|^2=1$ and $\operatorname{Re}(a_e\overline{b_e})=0$. Its diagonal blocks give
+$$\sum_e a_e K_e=0.$$
+If some $a_e$ is nonzero choose one of largest modulus. Take a unit vector in the range of the distinguished block of $K_e$ and evaluate the equation on that vector. The coefficient of $a_e$ is at least $1/2$. All coefficients are nonnegative and sum to $1$ because the vector is orthogonal to the corresponding minimal line. Thus the coefficient is exactly $1/2$, and some other nonzero $a_f$ equals $-a_e$. This already proves the assertion under strict inequalities.
+
+Near $U_0$ write $b_e=|b_e|z_e$, $z_e\in\mathbb T$. Then $a_e$ is a real multiple of $iz_e$. The phases $z_e$ together with the minimal phases are local coordinates by Theorem~\ref{tangentplanes} and the inverse function theorem. On the dense open set where the $z_e$ are pairwise distinct up to sign, the necessary equality $a_f=-a_e\ne0$ is impossible. Thus all $a_e$ vanish by continuity. The local coordinates give the claimed open piece of the torus.
+\end{proof}
+
+\begin{samepage}
+\begin{corollary}\label{smallrigid}
+In square orders through $25$, a commuting $C^1$ manifold attaining the square bound agrees locally with its tangent torus at every Hermitian point. This also holds in all orders when the tangent torus comes from the interchange constructions of Sections 4-5 or their independent simultaneous changes.
+\end{corollary}
+\end{samepage}
+
+\begin{proof}
+For a bipartite plane and a side $A$ meeting $B$, the trace is $|A\cap B|/|A|$. For $m\le5$ there are no tripartite planes by Section 4. Some side has size at most $m$, hence meets at most $2$ blocks since each nonempty intersection has size at least $2$. The larger intersection suffices. For every ordinary or changed interchange at least one side lies in a single block.
+\end{proof}
+
+\section{From tangency to containment}
+
+We now remove the restrictions on the block traces. Consider a plane with $2$ eigenvalues initially opposite. Up to their common phase write them locally as $e^{iu},-e^{-iu}$. Their half sum is $i\sin u$, so $t=\sin u$ measures the departure from the torus. Tangency only gives $t=0$ and $dt=0$ at the initial point. To prove that $t$ stays zero we will compute the norm of the departure twice, first on the eigenspaces and then on the entries of the matrix.
+
+\begin{samepage}
+\begin{theorem}\label{globalrigidity}
+Let $\mathcal M$ be a connected commuting $C^1$ manifold of flat unitaries of order $m^2$ and dimension $m(m+1)/2$. If $\mathcal M$ and an extremal affine torus $\mathcal T$ have the same tangent space at one common point, then $\mathcal M$ is open in $\mathcal T$.
+\end{theorem}
+\end{samepage}
+\begin{proof}
+Every member of $\mathcal M$ commutes with the tangent space at the given point by differentiating the commutation relation. Indeed, keep the first matrix fixed and differentiate the second at the common point. Varying just one phase of $\mathcal T$ shows that this tangent space contains a nonzero multiple of the corresponding coefficient. Each matrix of $\mathcal M$ therefore commutes with every coefficient. Since the coefficients have orthogonal ranges, and each rank $2$ coefficient has $2$ distinct nonzero eigenvalues, the common eigenlines of $\mathcal T$ are invariant. Use the Hermitian choices $T_e$ on the rank $2$ planes, with $P_e=T_e^2$. Thus each member preserves the minimal lines and acts on each plane as $a_eP_e+b_eT_e$, with
+$$|a_e|^2+|b_e|^2=1,\qquad \operatorname{Re}(a_e\overline{b_e})=0.$$
+At the common point all $a_e$ vanish. Locally put
+$$b_e=z_e\sqrt{1-t_e^2},\qquad a_e=iz_et_e,\qquad z_e=e^{i\theta_e},\qquad t_e\in\mathbb R.$$
+The $\theta_e$ and the minimal phases in local arguments are coordinates on $\mathcal M$ by tangency and the inverse function theorem. The $t_e$ are $C^1$ functions whose values and differentials vanish at the point.
+
+Use the Hilbert space of matrices with scalar product $\langle X,Y\rangle=\operatorname{Tr}(XY^*)/2$. Both the $T_e$ and the $P_e$ are orthonormal lists, with $\langle T_e,P_f\rangle=0$ for all $e,f$. Put $A=\sum_e a_eP_e$ and write $A_e$ for its restriction to the entry support $S_e$ of $T_e$, extended by zero. The diagonal blocks of $A$ vanish by the minimal line compression. Each $S_e$ has $2m^2$ entries, since $\|T_e\|=1$ in this normalization and its nonzero entries have modulus $1/m$. On $S_e$ the full matrix is $A_e+b_eT_e$. Its squared norm there is one by flatness, and $\langle T_e,A_e\rangle=\langle T_e,A\rangle=0$. Thus
+$$\|A_e\|^2=|a_e|^2,\qquad A=\sum_e A_e.$$
+In particular $A_e$ vanishes precisely when $t_e=0$. This says more than the equality of the total squared norms. The projections $P_e$ may overlap as matrices, yet the squared norm of their sum with coefficients $a_e$, restricted to each separate $S_e$, is exactly $|a_e|^2$.
+
+Suppose there are points arbitrarily close to the given point where some $t_e$ is nonzero. In each shrinking coordinate neighborhood choose a point maximizing the number of nonzero $t_e$. The active set is then constant on an open patch around the chosen point by continuity and maximality. Pass to a subsequence with a fixed nonempty active set $I$, of size $k$. On each such patch use only indices in $I$ and put
+$$W_e=\frac{A_e}{a_e},\qquad P=(P_e)_{e\in I},\qquad W=(W_e)_{e\in I}.$$
+Here the last $2$ expressions denote isometries from $\mathbb C^k$ into the matrix space, with the indicated columns. Indeed the $W_e$ are unit vectors on disjoint supports. Inactive restrictions vanish, so $Pa=Wa$.
+
+Write $\partial_i$ for the derivative in $\theta_i$, $i\in I$, holding all other coordinates fixed. Keep the $2$ expressions for $A$ and differentiate them. Since $P,W$ are isometries, we have
+$$\|\partial_i a\|^2=\|W\partial_i a+(\partial_i W)a\|^2,\qquad
+\|W\partial_i a\|^2=\|\partial_i a\|^2.$$
+Subtract the common term. The columns $W_e$ and their derivatives stay supported on $S_e$, so only products with the same index remain. We obtain
+$$\sum_{e\in I} t_e^2\|\partial_i W_e\|^2
+=-2\operatorname{Re}\sum_{e\in I}\overline{\partial_i a_e}\,a_e\langle \partial_i W_e,W_e\rangle
+\le 2t_i^2|\operatorname{Im}\langle \partial_i W_i,W_i\rangle|.$$
+Indeed the inner products are purely imaginary and $\overline{\partial_i a_e}\,a_e=t_e\partial_i t_e-i\delta_{ie}t_e^2$. In particular $\|\partial_i W_i\|\le2$.
+
+At each entry of $S_i$ put $w=(W_i)_{xy}/(T_i)_{xy}$. Flatness there gives
+$$|\sqrt{1-t_i^2}+it_iw|=1,\qquad
+\operatorname{Im} w=\frac{t_i(|w|^2-1)}{2\sqrt{1-t_i^2}}.$$
+Both $w$ and $\partial_i w$ are bounded by the preceding norm bounds. Since $t_i$ and $\partial_i t_i$ tend to zero along the sequence, the displayed formula and its derivative show that $\operatorname{Im}w$ and $\operatorname{Im}\partial_i w$ tend to zero. Thus $\operatorname{Im}\langle \partial_i W_i,W_i\rangle$ tends to zero. The derivative estimate gives
+$$\|(P-W)\partial_i a\|=\|(\partial_i W)a\|=o(|t_i|).$$
+Dividing each column by $it_i$ yields
+$$(P-W)D(R+iI_k)=o(1),\qquad
+D=\operatorname{diag}(z_e),\qquad R_{ei}=\frac{\partial_i t_e}{t_i}.$$
+The matrix $R$ is real, and it may be unbounded since we divided by the possibly very small numbers $t_i$. For any real row $x$, however, the imaginary part of $x(R+iI_k)$ is just $x$. Thus a real unit row in the span of the rows of $(P-W)D$, with uniformly bounded coefficients, would contradict this estimate. To find such a row we use the following rank argument.
+
+Pass to limits $W_*,D_*$ of the isometries and the phase matrices. We claim that $P-W_*$ has complex rank strictly greater than $k/2$. Indeed $C=W_*^*P$ is a contraction and $\operatorname{Re}\operatorname{Tr}C=0$. To see the trace assertion, on $S_e$ the limiting ratios of $W_e$ to $T_e$ are real and the entrywise ratios of $P_e=T_e^2$ to $T_e$ are purely imaginary. The latter follows in the coordinates of Section 2 since $T_e$ is purely imaginary there, and the ratios are unchanged by diagonal conjugation.
+
+On the kernel of $P-W_*$ the contraction $C$ acts as the identity. In an orthonormal basis starting with this kernel, the real part of every remaining diagonal entry is at least $-1$. Thus the kernel has dimension at most $k/2$, with equality forcing $C$ to act as minus the identity on the complement by equality in Cauchy-Schwarz. Then $C$ would be unitary, implying $P=W_* C$ by orthogonal projection onto the range of $W_*$. This is impossible since all $W_*$ columns vanish on the diagonal, while each $P_e$ has trace $2$. This proves the strict rank claim.
+
+Choose $r>k/2$ rows of the limiting matrix $(P-W_*)D_*$ that are linearly independent over $\mathbb C$. The corresponding rows along the sequence remain independent, with smallest singular value bounded away from zero. Their complex span contains a real unit row $x$ since its real dimension is $2r>k$. This row is a combination of the chosen rows with bounded coefficients. The last derivative estimate therefore gives $\|x(R+iI_k)\|=o(1)$, contradicting $\|x(R+iI_k)\|\ge\|x\|=1$.
+
+This proves local containment, hence local openness by equality of dimensions. The set of common points with equal tangent spaces is closed in $\mathcal M$ by compactness of the torus and continuity of the tangent spaces. It is open by the local assertion just proved and is nonempty. Connectedness completes the proof.
+\end{proof}
+
+\begin{samepage}
+\begin{corollary}\label{allorders}
+If a commuting $C^1$ manifold of flat unitaries attains the square bound at a Hermitian point up to a scalar, its connected component through that point is open in the unique extremal affine torus of Theorem~\ref{tangentplanes}. In particular a compact connected manifold under these assumptions is the whole torus.
+\end{corollary}
+\end{samepage}
+\begin{proof}
+Apply Theorem~\ref{globalrigidity} to the torus supplied by Theorem~\ref{tangentplanes}. In the compact case the image is also closed in the connected torus.
+\end{proof}
+
+\section{Pairing eigenvalues and rigidity}
+
+What if we have no Hermitian point? In an extremal torus a pair of eigenvalues $z,-z$ moves with just one parameter. More generally, whenever the ratio of $2$ eigenvalues is constant on an open set, knowing either eigenvalue there determines the other. We call these $2$ columns of the common eigenbasis paired on the open set. We will recognize a torus by finding enough such pairs, without assuming any particular form for their eigenvectors.
+
+We first work at a single flat unitary $U=V\operatorname{diag}(z_a)V^*$ in the family. Take a countable algebraically closed subfield $K$ of $\mathbb C$ containing all the entries of $V$ and stable under conjugation. We want to count independent phases. For now independence means algebraic independence over $K$. Thus the degree of a list is the largest number of its members satisfying no nonzero polynomial relation over $K$, namely its transcendence degree. To fix the other phases, we adjoin them to $K$ and take the algebraic closure. All subsequent adjunctions are understood in this sense. For example $z$ and $z^{-1}$ together have degree at most $1$, even though for transcendental $z$ they are linearly independent over $K$.
+
+An index $a$ is called nonminimal when column $a$ of $V$ has more than $m$ nonzero coordinates. We recall the estimates of \cite{comm2} for such indices. After fixing all remaining phases, a list of length $M\le12$ has degree at most $M/2$. For a longer list we fix all but $12$ of its members, and see that the deficit, meaning the length minus the degree, is at least $6$. If the phases tested are moreover pairwise independent over $K$, the conditional bounds for lists of lengths $2$ through $8$ are
+$$0,1,1,1,2,3,3$$
+in square order, by Sections 5, 8 and 9 of \cite{comm2}. Indeed, equality at $4$ degrees on $8$ labels would require $q^2=8m^2$ for the number $q$ of active rows.
+
+\begin{samepage}
+\begin{lemma}\label{rankcost}
+Consider a list of $M$ phases. Suppose every sublist $H$ has transcendence degree at least $|H|/2$ over a conjugation-stable algebraically closed field $F$, and no $2$ phases have ratio in $F$. If the phases satisfy affine equations over $F$ with real coefficient matrix of rank $r$, their degree over $F$ is at most $M-2r$.
+\end{lemma}
+\end{samepage}
+\begin{proof}
+For a single row $\sum_a b_a z_a=c$ we also have $\sum_a b_a/z_a=\bar c$, since $b_a$ is real and $|z_a|=1$. Differentiating, with $F$ held fixed, gives
+$$\sum_a b_a\,dz_a=0,\qquad \sum_a b_a z_a^{-2}\,dz_a=0.$$
+Write $R$ for the coefficient row space and $D=\operatorname{diag}(z_a^{-2})$. Thus the relations come from $R$ and $RD$ over the field of the phases. We use algebraic differentials as in \cite{comm2}, so the argument applies at a single matrix. Independent differential relations bound the deficit from below, since in characteristic zero the differentials of a transcendence basis form a basis of differentials. It is therefore enough to show that $R$ and $RD$ have zero intersection. Suppose the intersection has dimension $w>0$ and union of supports $H$. Restrict to the subspace of $R$ supported on $H$, of dimension $u$. Elimination allows us to compute this intersection over $F(z_a:a\in H)$. Writing $d_H$ for the degree there over $F$, we have
+$$|H|-d_H\ge 2u-w.$$
+Choose a generic vector $b$ in the intersection, with $w$ independent parameters in a basis over that field. Both $b$ and $c=bD^{-1}$ belong to the restricted row space after extension. Their coordinates recover all $z_a^2=c_a/b_a$ on $H$, and after taking square roots recover the parameters. Thus
+$$d_H+w\le 2u.$$
+Since $2d_H\ge |H|$, all inequalities are equalities. Consequently $b,c$ are $2$ independent generic vectors of the restricted space.
+
+In coordinates on these $2$ copies, $b_a,c_a$ are nonzero linear forms in separate variables. In the field of rational functions in these $2$ groups of variables, no $c_a/b_a$ is a square, and neither is the quotient of any $2$ of them. Indeed proportional coordinate forms on the restricted space would give equal quotients and hence a phase ratio $\pm1$. Otherwise the linear factors distinguish the classes by unique factorization. Square roots of distinct nontrivial square classes are linearly independent together with one over this field, by the distinct sign characters of the multiquadratic extension. But a nonzero restricted coefficient row gives an affine relation on these roots, a contradiction. This proves the claim.
+\end{proof}
+
+We apply the lemma to the diagonal squares of the original matrix. Their entries are already prescribed by the minimal columns. Once the eigenvalues outside a list are fixed, the remaining terms on the squares have a prescribed sum. This is the source of the affine equations.
+
+\begin{samepage}
+\begin{lemma}\label{sixpaired}
+Suppose a common eigenbasis has $m$ minimal columns. Let $J$ consist of $M$ nonminimal labels with $M$ positive and even, $M\le10$ or $M=12$ and $m=4$. If their degree over the field $F$ fixing all the other phases is $M/2$, some $2$ labels in $J$ have eigenvalue ratio in $K$.
+\end{lemma}
+\end{samepage}
+\begin{proof}
+Every sublist $H$ has degree at least $|H|/2$ over $F$ by applying the conditional estimate to $J\setminus H$. For $M=2$ the sum of the $2$ spectral terms on the minimal squares is fixed. Each column occurs there, so the equation at one diagonal cell has $2$ nonzero coefficients. Its right side must vanish, since otherwise taking moduli after solving for one phase makes both algebraic. Thus the ratio lies in $K$. For $M>2$, if $2$ phases have ratio in $F$, adjoining them leaves full half degree on the remainder and induction applies.
+
+Assume now that no ratio is in $F$. We may use the conditional estimates requiring pairwise independence over $K$. Indeed, multiply all phases by a common unit scalar transcendental over the original field of all phases. The new ratios still lie outside $K$ and any $2$ phases of $J$ are now independent over $K$. Any upper bound for a conditional degree still holds on adjoining the scalar too, which restores the original conditional degree by transcendence.
+
+The cases $M=4,6,8$ follow at once. Write $K_a$ for the signatures of Section 7. Compression to the minimal squares gives
+$$\sum_{a\in J}z_a K_a=\text{constant}.$$
+In real coordinates on Hermitian matrices, extended complex linearly, the coefficient rank $r$ therefore satisfies $4r\le M$ by Lemma~\ref{rankcost}.
+
+When $m=4$ and $M=12$, in each block the restrictions of these columns span the full $3$-dimensional complement of the minimal line. Their rank $1$ matrices thus span at least $3$ dimensions. There is equality, since $r\le3$. Choose $3$ independent restrictions. In the coordinates sending these to the standard basis, every outer product is diagonal, so each restriction lies on one of those $3$ lines. Projection from the signature span to this block is injective. Thus there are no zero restrictions, and columns giving the same line have identical signatures by total trace $1$. Each of the $3$ classes has size at most $4$, since its vectors are on one line per block. Hence all $3$ sizes are $4$. The $3$ signatures are independent and all nonminimal labels are present, so the $4$ unit phases in each class sum to zero. They pair into opposites, a contradiction.
+
+It remains to consider $M=10$. We first bound the rank of the list of signatures, then use the rows on which a class of columns vanishes, and finally compare the resulting subspaces with the Hilbert-Schmidt norm of a compression. No $4$ independent labels over $F$ can be seen on every active row. Otherwise freeze a fifth basis label and use the balanced cut bound of \cite{comm2}, Section 5, with $2$ labels of each color. $9$ labels remain, which is impossible. In particular $r\ne1$, since then all signatures agree. Thus $r=2$. As the signatures have trace $1$ they lie on a real affine line. Call the $2$ endpoint classes $A,B$, of sizes $a,b$, and the remaining list $C$. Each active row sees all of $C$, since its diagonal weight there is a strict convex combination of the $2$ endpoint weights, at least one of which is positive. The only possible omissions are all of $A$ or all of $B$.
+
+Each endpoint class has size at most $4$. Indeed, eliminating its signature gives an affine equation with nonzero real coefficients on all $10-a$ remaining phases, say. There must be at least $3$, by Lemma~\ref{rankcost} and the half lower bound. For $a=5,6,7$ these phases contribute at most $8-a$ degrees and the class itself at most $1,2,3$ respectively, insufficient. If at most one endpoint class is ever missed, the other labels have degree at least $4$ by the conditional bounds, again impossible.
+
+Thus both omissions occur. The cell between $2$ such rows contains exactly the phases of $C$ and a fixed term. Since $|C|\ge2$, its modulus gives $d_C\le |C|-1$ by a nonzero mixed coefficient. Also $d_C\le3$ by the balanced cut argument. Over the field fixing $C$, each endpoint class has fixed sum by independence of the $2$ signatures. A class of size $1$ or $2$ thus gives no degree, since opposite pairs were excluded. A class of size $3$ gives at most one and a class of size $4$ at most $2$, by solving for one phase and taking moduli. When adjoined last a class of size $4$ gives at most one. These bounds force $a=b=3$, $|C|=4$, $d_C=3$. Indeed with the larger size $4$ and the smaller at most $2$ the $2$ classes give at most one together, and with smaller size $3$ or $4$ use $d_C\le9-a-b$.
+
+Fixing $B,C$ leaves one degree on $A$. All $3$ phases move, since $2$ would contribute none. Their common support $T$ has size $2m$ by the $3$-column result in \cite{comm2}, Section 5. On the active sites outside $T$ the $4$ columns of $C$ have rank at most one. To see this, compare all these rows at one fixed site missing $B$. The resulting affine forms on $C$ have fixed modulus and use all $4$ variables of degree $3$, so are proportional by the modulus lemma of \cite{comm2}, Section 8. At least $3$ orthonormal combinations of the $4$ columns are therefore supported in $T$. Together with $A$ this gives $6$ orthonormal vectors supported there. The $3$ combinations need not be eigenvectors. Nevertheless the compression of $U$ to $T$ acts isometrically on at least $2$ of them after taking linear combinations, since the image must satisfy just one further linear condition off $T$. Its squared Hilbert-Schmidt norm would be at least $5$, contradicting $|T|^2/m^2=4$.
+\end{proof}
+
+\subsection*{Rigidity in order 16 and beyond}
+
+For $m=4$ the maximal dimension is $10$. Of the $16$ eigenvalues we can therefore afford to lose at most $6$ degrees. We will see that this forces $4$ common eigenvectors supported on $4$ coordinates each. The rest of the proof can then use the pairing argument of Section 9.
+
+For a row $i$ of $V$ the visible phases are precisely the $z_a$ with $V_{ia}\ne0$. Indeed the entire row $i$ of $U$ is the sum of the rows $z_aV_{ia}(\overline{V_{ja}})_j$ over these indices. The following proof counts them first in a single row, then compares the rows.
+
+\begin{samepage}
+\begin{lemma}\label{sixteenminimal}
+At a flat point in order $16$ with spectral degree at least $10$ over $K$, a common eigenbasis has $4$ minimal columns.
+\end{lemma}
+\end{samepage}
+\begin{proof}
+Write $g$ for the number of minimal columns. If $g<4$ the $16-g$ remaining labels have deficit at most $6$. For every nonempty sublist $H$ their degree on $H$ is strictly greater than $|H|/2$. Indeed the deficit there is at most
+$$6-\min\left(6,\left\lceil\frac{16-g-|H|}{2}\right\rceil\right),$$
+by conditioning the remaining labels. In particular all pairs are independent.
+
+Suppose first that $1\le g\le3$. Restrict the nonminimal columns to a minimal block. They span the $3$-dimensional complement of its constant line after rephasing. Their outer products give a homogeneous relation with the corresponding phases as coefficients. Their rank is therefore at most $3$ by Lemma~\ref{rankcost}, and exactly $3$ as before. Thus the nonzero restrictions run along $3$ lines, with one vanishing weighted sum of phases on each line. Each of the $3$ disjoint groups costs at least $2$ degrees by Lemma~\ref{rankcost}, so none can have more than $4$ labels, by adjoining it last and using the conditional bounds. There are no other labels, since adjoining these last would cost at least one further degree. This contradicts $16-g\ge13$.
+
+It remains to exclude $g=0$. For a set of $n$ labels write $b_n$ for the following lower bound on its degree, obtained by subtracting from $10$ the conditional upper bound on the other $16-n$ labels.
+$$(b_0,\ldots,b_{16})=(0,1,2,3,4,5,5,6,7,7,8,9,9,9,10,10,10).$$
+Take a row $i$ of $V$ seeing $n$ labels. We have $n\ge9$, since $1$ or $2$ visible labels are impossible by independence and the local extreme test of \cite{comm2}, Section 3, and at least $3$ cost at least $2$ by the same test.
+
+Write $n-\ell$ for the dimension of the linear span of the visible phases over $K$. By the row product lemma in \cite{comm2}, Section 4, there is a partition of the labels into parts of sizes $n_j$ with
+$$\sum_j (2b_{n_j}-1)\le 2(n-\ell)-b_n.$$
+Each singleton $a$ has $16|V_{ia}|^2$ assigned cells of row $i$ equal to multiples of $z_a$ over $K$. If $\ell=0$ this is impossible. A diagonal cell uses every visible phase, while $2$ distinct orthogonal rows of $V$ cannot have just one common label.
+
+The number $k$ of singletons satisfies $k\le4+4\ell$. Here are the details of the rank calculation needed to apply the row trace estimate in \cite{comm2}, Section 7. On the singletons use the columns
+$$P_a=(V_{ia}\overline{V_{ja}})_j,\qquad Y_a=\left(\frac{U_{ij}}{z_a}\right)_j$$
+where $Y_a$ is set to zero off its assigned cells. Both lists are orthogonal with squared norms $p_a=|V_{ia}|^2$. As $Y_a^*(U_{ij})_j=p_a z_a$, the rows of $Y^*P-\operatorname{diag}(p_a)$ are restrictions of relations over $K$ on the full visible list. Its rank is at most $\ell$, and its kernel equals that of $P-Y$ by equality of the $2$ Gram matrices. The trace estimate applied to the normalized columns thus gives $k\le4\sum_a p_a+4\ell$, as claimed.
+
+The short partition check is given below and in \texttt{rigidity.py}. Before imposing $k\le4+4\ell$, the minima of $k$ for $\ell=0,1,2$ are as follows. A dash means impossibility and the left column gives $\ell$.
+$$
+\begin{array}{|c|rrrrrr|}\hline
+ n&9&10&11&12&13&14\\ \hline
+ 0&-&-&-&-&0&-\\
+ 1&9&10&11&10&9&10\\
+ 2&-&-&-&-&13&14\\ \hline
+\end{array}
+$$
+To reproduce the table start with sum $n$ and repeatedly subtract an integer between one and the smaller of the remaining sum and the preceding choice, taking $n$ as the initial cap. At sum zero test the displayed product inequality for $0\le\ell\le n-b_n$, excluding singletons for $\ell=0$. No larger loss than $2$ occurs. On imposing the trace estimate the only survivor through $14$ is $n=13$, one part and $\ell=0$.
+
+In this case the $13$ phases are linearly independent over $K$ and have degree exactly $9$ by the product inequality. Fixing these $13$ leaves degree $1$ on the other $3$ phases. All $3$ move since a pair contributes no conditional degree. Write $R$ for the sum of the $13$ spectral terms. By the $3$-column result and its proof in \cite{comm2}, Section 5, the other $3$ columns $a,b,c$ have common support $T$ of size $8$, and we can take $b_j/a_j=\pm1$ there. Moreover for a leading pair $a,b$ we have
+$$R|_E=-D(cc^*)|_E,\qquad D\ne0,$$
+where $E$ is the support of $\lambda aa^*+\mu bb^*$ with $\lambda\mu\ne0$. Indeed the third spectral value has a finite nonzero limit while the reciprocal entries vanish on $E$. This support consists either of the $2$ squares of the sign classes or of the $2$ opposite rectangles between them, by the half-row counts on $T$.
+
+Linear independence of the $13$ phases implies that each of their projections restricted to $E$ is proportional to $cc^*|_E$, by taking differences after division entrywise. In the square case each of the $13$ vectors is proportional to $c$ on each class. This gives rank at most $2$ on $T$, whereas the restrictions must span the $5$-dimensional complement of $a,b,c$. In the rectangle case any nonzero multiple forces the vector to be proportional to $c$ separately on each class. The $2$ classwise restrictions of $c$ span $c$ and the fourth sign vector $(b_jc_j/a_j)_{j\in T}$. Thus orthogonality to $c$ alone allows the latter vector. However the leading-pair proof also gives a second pair $a,c$, with the roles of $b,c$ reversed.
+
+If this second support consists of squares we are done as before. Otherwise each restriction either lies on the fourth sign line or is supported on just one of the $4$ $2$-site sign classes. Indeed a restriction on both $b/a$ classes is on the fourth line, and likewise for $c/a$. A restriction confined to one $2$-site class lies on its $1$-dimensional complement to $a$ there. Thus on $T$ the $4$ sign vectors and $4$ local complements diagonalize the compression. Write $S$ for the sum of its $4$ sign eigenvalues and $L_j$ for the eigenvalue on local complement $j$. The $2$ types of entries within that class give
+$$|S+4L_j|=|S-4L_j|=2.$$
+In fact $S\ne0$. Writing $w$ for the fourth sign eigenvalue, the $3$ off-class sign patterns would give for $S=0$
+$$|z_a+z_b|=|z_a+z_c|=|z_a+w|=1.$$
+This contradicts pairwise independence. Consequently the $L_j$ have equal moduli and are all real-orthogonal to $S$. They agree up to sign. But these $4$ coefficients are nonzero linear forms over $K$ in disjoint subsets of the $13$ phases, since the restrictions span all $4$ local complements. This contradicts linear independence.
+
+We conclude that each row sees at least $15$ labels. Choose $10$ independent phases and divide them into $2$ sets of $5$. Each row sees at least $4$ of each color. If the degree were larger than $10$ the deficit bound would already fail. The balanced cut argument of \cite{comm2}, Section 5, with $4$ of each color visible forces both cuts to have exactly $8$ cells in every row. Indeed the $2$ minima agree and equal half the $16$ active sites. Each projection trace on $8$ neighbours is then $8\cdot8/16=4$. Yet each row sees all $5$ of at least one color, requiring trace at least $5$ on that side. This last contradiction proves the lemma.
+\end{proof}
+
+We can now return to smooth families. A smooth choice of $s$ local eigenvalue coordinates gives $s$ algebraically independent numbers over a countable field at a dense set of points. Conversely, if on a residual set at least one of finitely many continuous ratios belongs to this field, one ratio must be constant on some open set. We use both observations below.
+
+\begin{samepage}
+\begin{theorem}\label{nearpaired}
+Let $\mathcal M$ be a connected commuting $C^1$ manifold of flat unitaries of order $m^2$ and dimension $s=m(m+1)/2$. For $m\ge5$ suppose in addition that in some common eigenbasis all but at most $11$ nonminimal labels can be put into disjoint pairs with constant eigenvalue ratios on a nonempty open patch. Then $\mathcal M$ is open in an extremal affine torus. This holds without any spectral assumption for $m\le4$.
+\end{theorem}
+\end{samepage}
+\begin{proof}
+For $m\le4$ choose any common eigenbasis and start with the whole manifold as our patch. Shrink the patch and maximize the number $p$ of such pairs over all nonempty open subpatches. Write $g\le m$ for the number of minimal columns, which have disjoint supports by the minimal column estimate in \cite{comm2}. There remain $M=m^2-g-2p$ unpaired nonminimal labels. Include all the fixed ratios in the countable field $K$. On a residual set of points in the patch the spectral degree over $K$ is at least $s$. Indeed locally $s$ argument coordinates project onto an open set by the inverse function theorem. The zero sets of nonzero polynomials over $K$ on the corresponding phase coordinates are nowhere dense, so Baire's theorem applies.
+
+For $m=4$ Lemma~\ref{sixteenminimal} gives $g=4$ and hence $M\le12$ even if we start with no pairs. For $m\le3$ we always have $M\le9$. Thus in every case the conditional half bound gives
+$$s\le g+p+\left\lfloor\frac M2\right\rfloor\le\frac{m^2+g}{2}\le s.$$
+Thus $g=m$, $M$ is even and the unpaired list has full conditional half degree. If $M>0$, Lemma~\ref{sixpaired} gives a further ratio in $K$. By countability one of the closed ratio conditions holds on a nonempty open subpatch. This contradicts maximality.
+
+The $m$ minimal phases and one phase per pair now give $s$ local coordinates by dimension. Each entry is a linear combination $\sum_j c_j z_j$ of these coordinates. Its squared modulus is constant on an open set, so every coefficient $c_j\bar c_k$ of $z_j/z_k$ for $j\ne k$ is zero. Thus at most one term occurs at each entry. This proves that the corresponding spectral sums have disjoint entry supports. Freeing the phases gives an extremal affine torus tangent along the patch. Theorem~\ref{globalrigidity} concludes the proof.
+\end{proof}
+
+\section{Smooth rigidity in order 25}
+
+Let $v$ be a common unit eigenvector with just $5$ nonzero coordinates. Write $W$ for its support. If $Uv=zv$, the squared Hilbert-Schmidt norm of the compression of the flat unitary $U$ to $W$ is $25/25=1$. The vector $v$ already accounts for this norm. Thus
+$$U_{W,W}=zvv^*|_{W,W}.$$
+In particular $v$ is flat on $W$. All the other spectral terms must add up to zero on this square. These are the equations we will use to recognize an entire extremal torus.
+
+What if we know only that $2$ eigenvalues travel together? In order $25$ the maximum dimension is $15$ by \cite{comm3}. A single prescribed ratio leaves $23$ other eigenvalues which must supply at least $14$ degrees of freedom. We will show that this is impossible unless a minimal vector is present.
+
+\subsection*{How many eigenvalues can still move?}
+
+Take $U=V\operatorname{diag}(z_a)V^*$ of order $25$ as in Section 9. Write $v_a$ for column $a$ of $V$ and $T_a=\operatorname{supp}v_a$. For a list of $M$ nonminimal columns fix all exterior phases by adjoining them to $K$ and taking the algebraic closure, denoted by $F$. Its degree is the transcendence degree of its phases over $F$. Its cost is $M$ minus this degree. Costs add when we adjoin the phases in several steps, using the enlarged field at each step. A site is active if it sees at least one of the $M$ columns. If there are $T$ active sites then $T^2\ge25M$, by the compression estimate.
+
+By \cite{comm3} the cost is at least $\min(\lceil M/2\rceil,7)$. If any $2$ of the phases are algebraically independent over $K$, the cost is at least
+$$B(M)=|\{1,2,3,5,7,11,13\}\cap[1,M]|.$$
+The distinction between $K$ and $F$ matters. Even a phase which becomes fixed on adjoining the exterior can be independent over $K$ of each of the others separately.
+
+Here is the geometric argument we use to improve these bounds. We recall the simultaneous rescaling of \cite{comm2}, Sections 5 and 8. Choose a transcendence basis among the phases and color its members red and blue. By field embeddings fixing $F$, give the red phases values $nc_a$ and the blue ones values $1/(nc_a)$, where the $c_a$ are algebraically independent over $F$. Let $n$ tend to infinity through the positive integers. The resulting matrices need no longer be unitary, but satisfy
+$$(U_n)_{ij}(U_n^{-1})_{ji}=\frac{1}{25}.$$
+Pass to a subsequence so that all ratios of phases and entries to the reference scales have limits, allowing infinity. In the red cut take the labels $P$ and cells $E$ for which the phase or entry divided by $n$ does not tend to zero. Use the reciprocal phases and the transpose of the inverse for the blue cut $Q,G$. The label sets are disjoint, as are the cell sets. The row and column counts at $i$ for the red cut are both $25\sum_{a\in P}|V_{ia}|^2$, and likewise for the blue cut.
+
+Let $W$ consist of the vectors $x$ on $P$ for which $\sum_{a\in P}x_av_av_a^*$ vanishes off $E$. Projection of $W$ onto the red basis coordinates is onto. Indeed the rescaled phases on $P$ satisfy the defining linear equations up to errors tending to zero. Correcting by a fixed right inverse on the image gives the assertion by independence of the $c_a$. The visible dimension at $i$ is the dimension of the projection of $W$ onto the labels seen there. The corresponding matrix rows have precisely this dimension. After taking adjoints they belong to the span of the $v_a$ for $a\in P$ and are supported on the neighbors of $i$ in $E$. We use the conjugate basis for the blue cut.
+
+Suppose that the $2$ visible dimensions are at least $l,h$ on all active sites. Write $a,b$ for the respective minimum row counts. The projection trace on the neighbors of a minimum row gives
+$$\begin{aligned}
+25l&\le a(T-b),&25|P|&\ge25l+a(T-a),\\
+25h&\le b(T-a),&25|Q|&\ge25h+b(T-b).
+\end{aligned}$$
+Indeed each neighbor contributes at most $(T-b)/25$ to the first trace, and each of the $T-a$ other sites contributes at least $a/25$ to the remaining trace. For $l=h$ we need $M\ge4l+2$ unless $M=4l$ and $T^2=25M$, by the equality argument in \cite{comm2}. We can also fix an extra basis label before coloring. In the application below this leaves $9$ labels and we use $l=h=2$, which is impossible.
+
+We use the following observation about a missing red label. Starting with the labels missed at $i$, remove the blue basis labels. Whenever some site sees just one label of the remaining list, delete that label. If all visible phases divided by $n$ have finite limits, the limit of every deleted phase at this scale is algebraic over the field of the visible limits and $F$, after passing to a subsequence.
+
+Indeed in any sequence of solutions of the reciprocal equations a single term cannot dominate all others in a row by a factor tending to infinity. Otherwise the row count at this highest level gives $25|V_{ia}|^2=|T_a|$ for a nonminimal column, which is impossible. Thus boundedness after rescaling passes to each deleted label. Take the Zariski closure of the graph of the rescaling, with scale parameter $1/n$ now allowed to vary, retaining the visible, blue and deleted coordinates. At scale parameter zero fix the visible limits and the zero blue limits. The possible values of a deleted coordinate form a constructible subset of the line. An infinite such set is cofinite, and approximating its points by actual solutions would contradict boundedness. Here we use equality of the complex and Zariski closures of a constructible set as in \cite{comm2}.
+
+Consequently if a row misses only one selected red label and this label can be deleted, the visible dimension is at least the number of red labels. Otherwise the visible projection would have only the other red labels as coordinates, giving finite limits determined by their constants and contradicting independence. The same applies with the colors reversed.
+
+\begin{samepage}
+\begin{lemma}\label{tenlabels}
+For $10$ nonminimal labels in order $25$, pairwise algebraically independent over $K$, the conditional degree is at most $4$.
+\end{lemma}
+\end{samepage}
+\begin{proof}
+Suppose the degree is $5$. By adjoining any list first and applying $B$ to its complement, the minimum degrees for lists of sizes $1,\ldots,10$ are bounded below by
+$$1,\quad 2,\quad 3,\quad 3,\quad 4,\quad 4,\quad 5,\quad 5,\quad 5,\quad 5.$$
+Every active row sees at least $6$ labels. Indeed the row estimate of \cite{comm2} costs at least one degree for $1$ or $2$ labels and at least $2$ thereafter.
+
+Suppose a row sees a list $A$ of minimum size $r=6$ or $7$. It has degree $r-2$, and any $r-2$ are independent. Indeed after fixing them, neither a single moving term nor $2$ moving terms can remain in that row by the local pair estimate of \cite{comm2}. Every other active row sees at least $2r-10\ge2$ of $A$, hence at least $r-1$. Otherwise the cell joining the rows has fixed modulus with at least $2$ independent phase terms and a constant. This is impossible by comparing the mixed coefficients of the squared modulus. Choose $4$ independent labels in $A$, fix a fifth completing the basis and color the chosen ones $2$ and $2$. Any missing chosen label can be deleted using the original row. This gives the impossible cut on $9$ labels.
+
+Thus each active row misses at most $2$ labels. We again choose $4$ independent labels, $2$ of each color, so that no row misses $2$ of the same color. In addition, if a chosen label has the same proper support on the active sites as another label, we choose its mate in the opposite color. Indeed all such pairs are disjoint. With these choices a missing label can be deleted, since $2$ distinct supports can be separated by a site and a pair of identical supports has opposite colors. As before we fix a fifth label completing the basis, which gives the contradiction once the choice is made.
+
+If there are $1,2$ or $3$ repeated pairs, take one pair and extend it by $2$ labels outside all the pairs. This is possible since the available set has size at least $6$ and degree at least $4$. Any row missing the pair sees all the other labels. With $4$ or $5$ pairs, set aside $2$ genuine pairs. The remaining $6$ labels have degree $5$. Indeed once they are fixed, a row missing the first pair sees only the second among the $4$ remaining labels, so the second pair is algebraic by the local pair estimate, and conversely. Regard the $6$ as $3$ pairs, grouping the $2$ unpaired labels together if necessary. Some $2$ pairs have degree $4$ together. Otherwise subadditivity over the field of the first pair would bound the degree by $2+1+1=4$. Split both chosen pairs between the colors.
+
+Finally join $2$ labels if no active row misses both. There are at least $\binom{10}{2}-25=20$ edges. With no repeated pair it suffices to find $2$ disjoint edges whose $4$ ends are independent. Suppose none exist. Outside any edge the remaining edges form a matching. Indeed $2$ such edges meeting in one vertex would give $5$ labels of degree only $3$, since any $3$ are independent. Thus outside an edge at most $4$ edges remain, so the degrees of its ends sum to at least $17$. Each nonisolated vertex has degree at least $8$. A neighbor of either end outside this edge then has at least $6$ neighbors outside, contradicting the matching property.
+\end{proof}
+
+We may therefore replace $11$ by $10$ in the definition of $B$. We keep this improvement below.
+
+\subsection*{Integral weights on one row}
+
+We call a list strict over $F$ if every nonempty sublist of size $b$ has degree strictly greater than $b/2$ over $F$. Two useful facts from \cite{comm2} apply. First, the weights $25|V_{ia}|^2$ of the list are integers. Second, affine equations of rank $\ell$ over $F$ cost at least $2\ell$ degrees. The second assertion follows by differentiating the equations and their conjugates. We will also use this argument on a smaller set, where the coefficients of some equations may disappear.
+
+Here is the quantitative point where integrality enters. On a given row $i$ suppose that several eigenvalues appear unchanged up to constant factors on disjoint groups of entries. Put $p_a=|V_{ia}|^2$ and let $G_a$ be the group assigned to label $a$, with $|G_a|=25p_a=k_a$. Compare the two unit columns
+$$F_a=\left(\frac{V_{ia}\overline{V_{ja}}}{\sqrt{p_a}}\right)_j,\qquad
+Y_a=\left(\frac{\mathbf{1}_{j\in G_a}U_{ij}}{z_a\sqrt{p_a}}\right)_j.$$
+Each list is orthonormal. Also $U^tF_a=z_aF_a$. We use $F_a$ only for these columns, with $F$ still denoting the field of fixed data.
+
+\begin{samepage}
+\begin{lemma}\label{fourgroups}
+Suppose all the groups avoid $i$, the weights $25|V_{ja}|^2$ are integers for every $j$ and the differences $F_a-Y_a$ span a line. Then there are at most $4$ groups.
+\end{lemma}
+\end{samepage}
+\begin{proof}
+Take $5$ groups. Evaluation at $i$ gives $F_a-Y_a=\sqrt{p_a}w$, with $w_i=1$. Put $g=\|w\|^2/2$ and $P=\sum_a p_a$. Comparing the Gram matrices gives $Y_a^*w=-\gamma\sqrt{p_a}$ with $\operatorname{Re}\gamma=g$. By the rank one estimate of \cite{comm3}, Section 3, each $k_a\ge2$. The orthonormal system consisting of the $Y_a$ and the $i$th coordinate vector gives
+$$1+Pg^2\le2g.$$
+On $G_a$ we have $k_b|w_j|^2=25|V_{jb}|^2$ for all $b\ne a$. Put $d_a=\gcd(k_b:b\ne a)$. At every nonzero position of $w$ in $G_a$ we have $|w_j|^2\ge1/d_a$. There is at least one such position by $Y_a^*w\ne0$. At a zero position we would have $25|V_{ja}|^2=25/k_a$, possible only for $k_a=5$.
+
+For completeness the entire integer test is the following. List $2\le k_1\le\ldots\le k_5$ of sum at most $24$ and put
+$$L=\frac12\left(1+\sum_{a=1}^5\frac{b_a}{d_a}\right),\qquad b_a=\begin{cases}1&k_a=5,\\k_a&k_a\ne5.\end{cases}$$
+We have $g\ge L$. When $PL\ge1$ discard the list if $PL^2>2L-1$. Of the $324$ lists only $(2,2,2,2,2)$ and $(2,2,2,2,4)$ remain. The program \texttt{rigidity25.py} performs this test with fractions.
+
+In both cases $2|w_j|^2$ is a positive integer on all the groups. On a group of size $2$ write $(Y_a)_j=\xi_j/\sqrt2$, with $|\xi_j|=1$. Then
+$$25|V_{ja}|^2=\frac{25}{2}+2|w_j|^2+10\operatorname{Re}(\bar\xi_jw_j).$$
+The last terms at the $2$ sites are half-integers with sum $-4g$. For $|w_j|^2=1/2,1$ their absolute values are at most $13/2,19/2$ respectively.
+
+For the list ending in $4$ we have $7\le2g<15/2$, using the $12$ sites and the bound on $Pg^2$. Thus $4g=14$ and all $12$ sites have $|w_j|^2=1/2$, impossible since $14>13$.
+
+For the other list we have $3\le g<9/2$. Suppose $g\le7/2$. Put $w^*U^t w=Q\eta$ with $Q\ge0$, $|\eta|=1$, and $x_a=\operatorname{Re}(z_a\bar\eta)$. Expanding $Y_a^*U^tY_a$ and using flatness on its $2$ sites gives
+$$\left|\left(\frac{25}{2}-2g\right)z_a+Q\eta\right|\le5,\qquad Qx_a\le2g-\frac{15}{2}.$$
+Expansion of $w$ in an eigenbasis containing the $F_a$ gives $Q\le2g-g^2\sum_a p_a(1-x_a)$, since $|F_a^*w|^2=|\gamma|^2p_a$. Multiplying by $Q$ gives
+$$Q(2g-Q)\ge\frac{2g^2}{5}\left(Q+\frac{15}{2}-2g\right).$$
+Maximizing the resulting quadratic in $Q$ requires $(1-g/5)^2\ge(2/5)(15/2-2g)$. The difference increases on this interval and is negative at $7/2$.
+
+Thus $4g>14$. Each group has a site with $|w_j|^2\ge1$, so $2g\ge1+5(3/2)=17/2$. A group of total squared mass $3/2$ would give $4g\le13/2+19/2=16$. Thus each group contributes at least $2$, giving $2g\ge11$, a contradiction.
+\end{proof}
+
+We apply this to the visible labels of a strict list. Combine the contribution of the fixed labels in the row into one term when present, writing $f=1$ in this case and $f=0$ otherwise. Multiply the entire spectral list by a fresh common transcendental unit phase. The term from the fixed labels now has this phase, called label zero. Let $c$ be the cost over $F$ of the $r+f$ scaled labels visible in the row, where $r$ counts only ordinary labels. This cost cannot exceed that of the original $r$ over $F$. Every pair in the scaled row is independent over $F$.
+
+\begin{samepage}
+\begin{lemma}\label{rowlimit}
+In an active row of a strict list of nonminimal columns we have $r\ge5$ and $c\ge2$. If $c\le6$ then $r\le3c+1$, with $r=7$ excluded at $c=2$.
+\end{lemma}
+\end{samepage}
+\begin{proof}
+The first assertions follow from strictness and the local deletion estimate in \cite{comm2}. If the fixed term is absent apply deletion to the scaled matrix over $K$ before enlarging the field to $F$. If $r=7$ and $c=2$, any $5$ ordinary scaled labels are independent by the local pair estimate. With a fixed term present we work before scaling, when the degree over $F$ is $5$. Without it we work over $K$ with the scaled matrix. In this case the $7$ labels form the entire row, so their degree over $K$ is at most $5$ by the row estimate and at least $5$ by the degree over $F$. The description of a row of cost $2$ in \cite{comm2}, Section 10, gives one group per ordinary label with rank one differences, at most one group meeting the diagonal. This contradicts Lemma~\ref{fourgroups}.
+
+Suppose $r\ge3c+2$, with $2\le c\le6$. Write $\ell$ for the dimension of the linear relations on the scaled row. They give affine relations before scaling, so $2\ell\le c$. Here if $f=0$ we can apply the doubling estimate directly to the scaled list. Partition the row labels as in Section 9, so each singleton owns a group of cells where only its phase occurs. Write $h$ for its number of parts, $t$ for the sum of their individual degrees minus their joint degree, and $s$ for the number of ordinary labels forming singleton parts. By \cite{comm2}, Section 6, we have
+$$h\ge r+f-3c+2\ell+2t.$$
+A part is internal if the entries assigned to it are linear combinations over $F$ of its own labels. At most $t$ parts fail this test. If $\ell=0$, every internal part involving ordinary labels must own the diagonal cell, so $h\le1+f+t$, impossible.
+
+For $\ell>0$ put $H=r-3c+2\ell$. Let $p$ be the cost of the $s$ ordinary singletons after adjoining the other row labels. Then $t\ge p$. The loss among the other parts is $t-p$. Their entries belong to the span of their combined labels by the elimination argument in \cite{comm3}, Section 6. Indeed the rows of the weighted differences $F_a-Y_a$ are restrictions of relations, so their singleton coefficients can be eliminated from any cell outside these groups. At most $t-p$ remaining parts fail to be internal. Each internal nonsingleton costs at least $2$ by \cite{comm2}. Consequently
+$$s\ge H+t+p-\left\lfloor\frac{c-t}{2}\right\rfloor.$$
+As $H\ge4$ we have $s\ge1$. Each singleton occurs in a relation since $F_a=Y_a$ would force minimality. Thus $p\ge1$, whence $s\ge2$ and $p\ge2$. Indeed take a relation involving $2$ such labels and fix all others. The right hand side is nonzero by pairwise independence, so the intersection of $2$ circles leaves finitely many choices. We obtain $s\ge H+2$.
+
+Let $R$ be the restriction of the relation space to the singletons and let $j=\dim R$. The weighted discrepancies have rank at most $j$. Thus $j=1$ would give at most $5$ singletons by Lemma~\ref{fourgroups}, whereas $s\ge6$. For $j=2,3$ the strict trace estimate in \cite{comm3} gives $s\le4+4j$.
+
+For clarity we give the differential argument improving the lower bound on $p$. After adjoining the other labels the differential relations contain the spaces $R$ and $\bar R\operatorname{diag}(z_a^{-2})$ on the scaled singletons, extended to the field of the phases. Here $z_a$ denotes the scaled phase. If the intersection has dimension $w$, then $p\ge2j-w$. In particular $p\ge j$. If $w>0$ let $S$ be the union of supports in this intersection and $v$ the dimension of the subspace of $R$ supported in $S$. We have
+$$\operatorname{trdeg}_F F(z_a:a\in S)+w\le2v.$$
+Indeed a generic vector of the intersection and its coordinatewise product with the squared phases lie in $2$ fixed spaces of dimension $v$. Their ratios recover the squares on $S$, and elimination over $F(z_a:a\in S)$ recovers the $w$ independent parameters of the generic vector. Strictness therefore gives $|S|\le4v-3$.
+
+When $j=2$ we have $H\ge6$, $s\ge8$. If $v=2$ all singletons occur in $S$, giving $s\le5$. If $v=1$ the remaining discrepancies have rank at most one, giving $s\le1+5$. Hence $p\ge4$, so $s\ge H+8-1\ge13$, impossible. When $j=3$ we have $H\ge8$ and $p\ge3$, so $s\ge13$. The cases $v=3,2$ give at most $9,5+5$ singletons respectively. Thus $w\le1$, so $p\ge5$ and $s\ge18$, again impossible.
+\end{proof}
+
+\subsection*{4 missing labels}
+
+We now have enough information about the rows to use the $2$ cuts together. The reason for singling out $4$ missing labels is that $3$ are algebraic after fixing the others, whereas $4$ might still carry a parameter.
+
+\begin{samepage}
+\begin{theorem}\label{largecost}
+In order $25$ any list of $17,21,23$ nonminimal labels has conditional cost at least $8,9,10$, respectively. If all $25$ labels are nonminimal and their cost is at most $10$, some row of $V$ has at most $20$ nonzero entries.
+\end{theorem}
+\end{samepage}
+\begin{proof}
+We first record the precise bounds needed. We exclude, in succession, the following lists of length $M$ with cost at most $C$. We include a last line for the later application to the full matrix. On this last line we only derive a restriction on the rows.
+$$\begin{array}{|c|c|c|l|}\hline
+M&C&M-C&\text{Possible }r\le M-3\\ \hline
+17&7&10&13\\
+21&8&13&\emptyset\\
+23&9&14&19\\
+25&10&15&9,10,13,16,19,21,22\\ \hline
+\end{array}$$
+After proving a new cost bound we use it on every larger list by adjoining a sublist of the indicated size last. Thus in $B$ we insert $17$ when available, then $21$, then $23$.
+
+Here are the details behind the table. On each line the list is strict. Indeed the cost of any $k>0$ labels is at most $C$ minus the conditional lower bound on $M-k$ labels. Use $\min(\lceil(M-k)/2\rceil,7)$ and the preceding improvements without any independence assumption. The result is strictly less than $k/2$. Indeed for $M-k\le14$ use $2C<M$. For larger complements the cost of the $k$ labels is at most $C-7$, which suffices for $M=17,21$, using the bound at $17$ when $M=21$ and $k\le2$. At $M=23,25$ the preceding bounds give costs at most $0,1,2$ for $k=1,2$, $k=3,4$ and $k=5,6$ respectively, and $C-7$ suffices for $k\ge7$. Thus all weights are integral and we may use the stronger estimate $B$ on complements.
+
+At an active row with $r\le M-3$ we have $2\le c\le C-B(M-r)\le7$. Take $r\ge5$, $2c<r$, and apply Lemma~\ref{rowlimit} for $c\le6$. For example at $M=23$ the least values of $r$ for $c=2,3,4,5,6$ are $7,11,14,17,19$ respectively. Thus only $r=19$ is left. For the last line the field is $K$ and we may scale the entire matrix by a fresh common phase at the outset. Cost $2$ is impossible on a full physical row. Indeed any other row sees at least $2$ of its labels, since flatness gives an intersection and orthogonality rules out just one common label. The support estimate for a row of cost $2$ in \cite{comm2}, Section 5, would give $25(r-2)\le12r$, contrary to $r\ge5$. The program \texttt{rigidity25.py} checks the numerical substitutions.
+
+For now we use just the first $3$ lines. Whenever a row misses exactly $4$ labels, their conditional degree after fixing all others is one. Indeed for $M=17,23$ the row must cost at least $4,6$ respectively by Lemma~\ref{rowlimit}, and $B(4)=3$. The same argument applies to the last line if all rows miss at most $4$, since $21$ visible labels must cost at least $7$. All $4$ missed phases then move, since after fixing one more there is no degree left. Every site seeing any of the $4$ sees at least $3$ of them by the local pair estimate.
+
+We claim that the union of the supports of these $4$ columns has size at most $15$. Keep all other phases fixed and send one of the $4$ to infinity. At the highest level we need at least $2$ labels. A highest pair has identical supports by exclusion of a unique largest term at any site. Thus it meets every active site of the $4$, and there are at most $14$ such sites by the extreme pair estimate in \cite{comm3}, Section 7. A highest triple also meets every such site, with at least $2$ terms there, so the extreme triple estimate of the same paper gives at most $15$ sites.
+
+If all $4$ are highest, exactly $100$ entries diverge. On these cells the fixed contribution vanishes, by taking limits in the inverse. The $4$ terms therefore account for squared norm $100/25=4$ on these cells in the original matrix. This is their entire squared norm. Hence their sum vanishes elsewhere. The $4$ phases are linearly independent over $F$, since one relation would cost $2$ on $4$ labels by doubling, contrary to strictness. Thus the union of the $4$ support squares has $100$ cells. Every $2$ active sites see a common label among the $4$, so the union is a square of side $10$. This proves the claim.
+
+Call each distinct set of $4$ labels omitted together a set $D$. It is omitted by at least $T-15$ active sites. The corresponding sets of sites are disjoint, and different sets $D$ share at most one label, since a site meeting one of them sees at least $3$ of it.
+
+\smallskip
+\noindent\textit{Lists of size $17$ or $21$.} At $M=17$ we have $T\ge21$, hence at most $3$ sets $D$. We can choose a transcendence basis with at most $2$ labels in each $D$ and none shared by $2$ such sets. We give the selection argument. Let $E$ be the set of shared labels, of size at most $3$. There are at most $3,5,8,12$ labels in the union of $E$ with any $j=0,1,2,3$ sets $D$, respectively. Indeed a shared label outside the chosen sets must come from a pair of the other sets. By $B$ the degree lost on deleting this union is at most $0,1,3,6$, respectively, always at most $2j$.
+
+To see why these inequalities suffice, use the differentials of the phases, whose linear rank equals the degree in characteristic zero. First take a basis from outside the sets and divide out its span. Suppose the remaining dimension is $d$ and there are $q$ sets. Make $2$ copies of the private list $D\setminus E$ for each set, adding to each copy the same $2q-d$ independent auxiliary vectors in a new space. Any selection of copies from $k$ distinct sets spans dimension at least
+$$d-2(q-k)+(2q-d)=2k.$$
+Thus we can choose independent representatives, one per copy. Indeed if a nonempty proper subcollection spans exactly its size, solve it first and pass to the quotient. Otherwise choose any nonzero vector in the first list and pass to its quotient. Both reductions preserve the required inequalities and prove the assertion by induction. Discarding the auxiliary vectors gives the desired basis.
+
+Use $10$ basis labels at $M=17$ and $13$ at $M=21$, fixing any extra basis labels. Split the selection as evenly as possible. Separate the selected pairs in each $D$ and any selected pairs of identical proper support. These requirements are disjoint, since a mate of a label in $D$ also belongs to $D$, and outside the sets a row can miss at most $2$. A row missing $4$ loses at most one selected label of either color. For other rows a loss of $2$ in visible dimension would require $2$ omitted selected labels of the same color. They have distinct supports. If all phases divided by $n$ are bounded, successive deletion recovers both constants from the visible limits. Otherwise normalization by the largest phase gives an extra vector in the cut space, zero on all selected labels and visible at this row. Hence the loss is at most one in either case.
+
+Thus both colors have visible dimension at least $4$ at $M=17$ and at least $5$ at $M=21$. The sharp equal bound excludes $4\cdot4+1$ and $4\cdot5+1$, respectively.
+
+\smallskip
+\noindent\textit{Lists of size $23$ or $25$.} We treat $23$ and the last line with at most $4$ omissions together. Use $7$ red and $7$ or $8$ blue basis labels, fixing any extra basis labels. We have $T=24,25$ for $M=23$ and $T=25$ for $M=25$. Call a label short if its support has at most $T-8$ sites. There are at most $2$ sets $D$, consisting of short labels.
+
+We can make the selection so that there are at most $2$ short labels of either color and at most one label of either color in each $D$. With no set $D$ there are at most $\lfloor3T/8\rfloor\le9$ short labels by counting zeros. Extending a basis from the other labels uses at most $9-B(9)=4$ short ones. With one set $D$, at most $15$ sites see any of it and all other sites miss nothing else. There are at most $\lfloor45/8\rfloor=5$ short labels outside $D$. First use the long labels, then those outside $D$, then $D$. At most $4$ short labels are needed in all and at most one from $D$.
+
+With $2$ sets $D$, at most $30-T$ sites miss anything else. There are at most $2$ short labels outside the sets. Thus they may be omitted when taking a basis, since together with a possible shared label there are at most $3$ of them. The degree loss on deleting these labels and one of the sets is at most $6-B(6)=2$, and on deleting all short labels it is at most $10-B(10)=4$. The same selection argument with $2$ copies per set therefore works, starting with the long labels.
+
+Split the chosen short labels evenly, separating any $2$ from the same $D$. Also separate the selected members of any triple of identical proper supports of size at most $14$ when just $2$ members are selected. Such triples outside the sets $D$ are disjoint, since no other site misses more than $3$ labels. A triple touching a set lies entirely in it. Thus the requirements amount to disjoint pairs, and we complete the colors arbitrarily to the prescribed sizes.
+
+We show that the visible dimension at each row is at least $k-1$ for a color with $k$ selected labels. Work with red, the reciprocal argument being identical. For a row missing $4$ labels this is clear by selection. Suppose at most $3$ are missing. A loss of $2$ or more requires at least $2$ missing selected red labels.
+
+First suppose the visible rescaled phases are bounded. The visible limits belong to the projected cut space, defined over $F$. Thus their field has degree at most $k-2$ if the loss is at least $2$. If exactly $2$ selected red labels are missing, their constants are independent over this field since it already contains the other $k-2$ constants. Fix one of the $2$ and let the other become unbounded in the zero slice. This is possible by constructibility as in the deletion argument. At most one further unselected label is invisible. If there is no such label, the unbounded term would be alone, which is impossible. The third rescaled phase stays bounded along the original sequence since otherwise it would be the sole highest term. In approximating the varying slice points by actual solutions, this third label must now tie the unbounded one. Thus they form a highest pair, and have identical supports. Interchanging the $2$ chosen constants gives a triple of identical supports.
+
+Such a highest pair is supported on at most $14$ sites. Indeed every active row sees at least $M-4$ labels, so no projection diagonal of the pair can be one. If its leading matrix has minimum positive row count $b$ on $q$ sites, then $b\ge2$ by the projection trace. Its $b$ neighbors have total count at least $25$ and at most $50-b(q-b)$. For $q\ge15$ we have $b=2$ or $3$ and both fail. This proves the assertion. Our coloring excludes the resulting triple.
+
+If $3$ selected red labels are missing, their constants together have degree at least $2$ over the visible limits. Fix any one of the $3$ constants. At least one of the other $2$ can become unbounded, so those $2$ must form a highest pair by the same argument. Doing this for each choice shows that all $3$ are short, contrary to the coloring. An invisible blue label has limit zero and cannot supply a second highest term. In these slice arguments the approximating solutions can be taken with errors tending to zero, so every bounded rescaled entry remains bounded and the new highest level uses only the indicated labels.
+
+Finally suppose a visible phase divided by $n$ is unbounded. Normalizing at the highest level gives a visible vector in the cut space vanishing on all chosen labels. In particular the dimension of that space is at least $k+1$. A visible dimension at most $k-2$ now requires a kernel of dimension at least $3$. Thus there are $3$ missed red labels and the projection kernel contains their entire coordinate space. A larger loss is impossible. In the case of loss $2$ the red cut contains all $3$ support squares.
+
+We can now apply the cut inequalities with visible dimensions at least $5,5$ for $M=23$ and $5,6$ for $M=25$. At $T=24$ both minima are at least $8$, since the smaller $x$ satisfies $x(24-x)\ge125$. At $T=M=25$ the inequalities $a(25-b)\ge125$, $b(25-a)\ge150$ give $a\ge8$, $b\ge9$ by integer substitution. Thus any square in a cut has side at most $T-8$. At $T=25$, $M=23$ each cut needs at least $11$ labels. Indeed for $x=\min(a,b)$ and $y=\max(a,b)$ we have
+$$y(25-y)\ge x(25-x)\ge x(25-y)\ge125.$$
+Equality at $125$ in the last inequality is impossible by factorization. Hence each cut has at most $12$ labels and at most $300$ cells. The side of a square is then at most $17$. In every case the $3$ missed red labels would be short, again impossible.
+
+Thus the visible dimensions are at least $6,6$ for $M=23$, which would require at least $24$ labels. For $M=25$ they are at least $6,7$, giving
+$$150\cdot175\le a(25-b)b(25-a)\le\left(\frac{625}{4}\right)^2.$$
+This is false. We have proved the conditional bounds and excluded the last line when every row misses at most $4$ labels.
+\end{proof}
+
+\subsection*{Recognizing the torus}
+
+The cost bound for $23$ labels explains why one prescribed ratio is enough. An equally useful feature of the argument is that it recognizes a torus from a single common eigenvector. There is no need to identify the other $4$ minimal squares in advance.
+
+\begin{samepage}
+\begin{theorem}\label{rigidtwentyfive}
+Let $\mathcal M$ be a connected commuting $C^1$ manifold of flat unitaries of order $25$ and real dimension $15$. The following conditions are equivalent.
+\begin{enumerate}
+\item $\mathcal M$ is open in an extremal affine torus.
+\item There is a common eigenvector with exactly $5$ nonzero coordinates.
+\item There is a common orthonormal eigenbasis in which $2$ distinct columns have eigenvalues with constant ratio on a nonempty open subset of $\mathcal M$.
+\end{enumerate}
+In the third condition the $2$ eigenvalue functions are allowed to coincide.
+\end{theorem}
+\end{samepage}
+\begin{proof}
+The first condition gives the other $2$ by Sections 1-2, since each rank $2$ coefficient has opposite eigenvalues on its plane. If the third condition holds without the second, put the ratio in $K$. At a point of degree at least $15$ on the patch, the pair costs at least one and the other $23$ labels cost at least $10$ by Theorem~\ref{largecost}. This is impossible.
+
+Suppose now that we have a minimal common vector. Include it in a common eigenbasis and denote the number of minimal columns by $g$. Take a nonempty open patch with the largest possible number $p$ of disjoint constant-ratio pairs among the other columns. We will prove that the unpaired list is empty.
+
+Include the prescribed ratios in $K$. At a generic point the phases have degree at least $15$ over $K$, and no $2$ remaining unpaired phases have ratio in $K$. Indeed, $15$ local phase coordinates have open image. The Baire argument in Section 9 excludes both polynomial relations on these coordinates and the additional countably many closed ratio conditions, by maximality of $p$.
+
+The total cost is at most $10$. For a sublist of $b$ unpaired labels, after fixing its whole exterior, we now have the cost bound
+$$B(b)=|\{1,2,3,5,7,10,13,17,21,23\}\cap[1,b]|.$$
+Indeed multiply all phases by a common unit scalar transcendental over the original spectral field. Since the ratios lie outside $K$, any $2$ phases of the scaled unpaired list are independent over $K$. Adjoining the scalar afterwards recovers the original conditional degree, as in Section 9. We can thus use Lemma~\ref{tenlabels} and Theorem~\ref{largecost} together with the original bounds.
+
+Suppose for a contradiction that some unpaired labels remain. Fix the $g$ minimal phases and the $2p$ paired labels. Then repeatedly fix any nonempty proper sublist costing at least half its size over the current field. Write $a$ for the final number of fixed nonminimal labels, including the pairs. For the surviving list $J$ of ordinary labels and the final fixed field $F$, write $m$ for the length of $J$ in this proof and put
+$$m=|J|=25-g-a,\qquad u=\lceil a/2\rceil,\qquad C=10-u.$$
+Its cost over $F$ is at most $C$. Its degree is at least $m/2$ since $2C\le20-a\le m$, and every nonempty proper sublist has degree strictly greater than half its size over $F$. For $g<5$ we have strictness on $J$ too. In that case the integrality lemma of \cite{comm2} gives
+$$25|V_{ib}|^2\in\mathbb Z\qquad (b\in J).$$
+On any strict list, affine equations over $F$ of coefficient rank $h$ cost at least $2h$ by the doubling lemma of \cite{comm2}. For degree exactly $m/2$ we use Lemma~\ref{rankcost} for equations with real coefficients. Indeed for $m>2$ every pair has degree $2$ over $F$ by proper strictness.
+
+\smallskip
+\noindent\textit{Compression to one square.} Rephase coordinates so the minimal vector is constant on its support $W$. Write $r_b=v_b|_W$ for $b\in J$ and put
+$$R_W=\dim\operatorname{span}\{r_b\},\qquad h_W=\dim\operatorname{span}\{r_br_b^*\},\qquad R=\max_W R_W.$$
+The sum $\sum_{b\in J}z_br_br_b^*$ is prescribed over $F$, since the compression to $W$ is the minimal term alone and all the fixed terms are known. Real coordinates on the Hermitian matrices, extended complex linearly, give real coefficient equations. Thus $R_W\le h_W\le C/2$ for $m>2$.
+
+Let $\mathcal A$ be the span of the $a$ fixed nonminimal vectors. The space $L_W$ on $W$ orthogonal to the constant and to all $r_b$ has dimension $4-R_W$ and lies in $\mathcal A$. Its image by $U$ also lies in $\mathcal A$ and is orthogonal to the whole coordinate space on $W$. Consequently
+$$a\ge\sum_W(4-R_W),\qquad a\ge2(4-R_W).$$
+If either bound is attained, in the second case for the particular $W$ in question, the projection of $\mathcal A$ onto $W$ is precisely $L_W$. Then $\sum_{b\in J}r_br_b^*$ is the orthogonal projection onto the span of the $r_b$.
+
+If $h_W=R_W=r>0$, the nonzero restrictions fall on $r$ independent lines. Indeed, an invertible linear change sending a basis of restrictions to the coordinate vectors makes all the outer products diagonal by congruence. Each line gives a separate weighted sum of phases with prescribed value. Its group of labels costs at least $2$ and has size at least $5$ by proper strictness whenever it is a proper group. In applications with just one group equal to $J$ the size is already at least $5$. If the frame sum is a projection, these lines are orthogonal and each has total squared mass one.
+
+Here is a useful arithmetic observation. For an integral group of mass one, the nonzero rows of the matrix $(25|V_{ib}|^2)$ on the square and group give a positive integer matrix of rank one and total sum $25$. It factors as a column times a row of positive integers, by taking a primitive direction. Both sums exceed one since the direction is orthogonal to constants and the group has at least $5$ labels. Both sums are therefore $5$ and the group has exactly $5$ labels.
+
+If $h_W=r+1$ with $r=R_W\ge3$, one line still gives a separate equation, with the other outer products spanning $h_W-1$ dimensions. Indeed in the same coordinates the off-diagonal parts are proportional. If supported on a single pair, a coordinate outside the pair gives the line. Otherwise a vector giving a nonzero off-diagonal part has at least $3$ nonzero entries. Its products $x_i\bar x_j$ for $i\ne j$ determine its line even up to common scaling of the products, so there is just one additional line. In either case the separated group has size at least $5$. Adjoining the other labels first, then this group, gives
+$$C\ge 2(h_W-1)+B(5)=2h_W+2.$$
+The same inequality holds when $h_W=r\ge2$, by separating any one of the groups.
+
+\smallskip
+\noindent\textit{The shorter lists.} For $m\le14$ the unconditional half bound of \cite{comm3} forces $g=5$, $m$ even and degree exactly $m/2$. For $m\le10$ Lemma~\ref{sixpaired} then gives a ratio in $K$, a contradiction. For $m=12,14$, the $5$ squares cover every coordinate, so $\sum_W R_W\ge m$. On some square $R_W\ge3$, while $2h_W\le m/2$. Thus $R_W=h_W=3$, giving $3$ groups of size at least $5$, again impossible. Hence $m\ge15$, and $B(m)\ge7$ gives $u\le3$.
+
+\smallskip
+\noindent\textit{Rank 4.} A square of rank $4$ has $h_W=4$ and $u=0$ by the separated equation estimate. Thus $a=0$, so every square has rank $4$. Its $4$ lines are orthogonal, of mass one each. When $g<5$ each group has size $5$ by integrality. When $g=5$ this follows simply from $m=20$. At most $2$ labels are invisible on the square, since adjoining them last costs at most $10-8=2$.
+
+Write $e_D$ for the unit direction of a group $D$ and $r_b=\alpha_b e_D$ there. Each group still has degree at least one after fixing the other labels, since the other $3$ groups cost at least $6$ and the total cost is at most $10$. For $x$ off $W$ write
+$$U_{W,x}=\sum_D e_D c_D(x),\qquad c_D(x)=\sum_{b\in D}z_b\alpha_b\overline{V_{xb}}.$$
+For a given $D$ at least one coefficient $c_D(x)$ is transcendental over the other phases and $F$. Indeed the corresponding full row $e_D^* U$ recovers every phase in $D$, and vanishes on $W$.
+
+At such an $x$ divide the flatness equations on the support of $e_D$ by the corresponding components. The same transcendental number $c_D(x)$ lies on circles defined over the field of the others. Two different circles have at most $2$ intersection points, algebraic over that field. Their radii must therefore agree, and $e_D$ is flat on its support. Equality of the centers and orthogonality show that the contribution of the other directions vanishes there.
+
+At each site of $W$ the squared moduli of the $4$ directions sum to $4/5$. Each nonzero term is $1/s$ with $2\le s\le5$. Clearing denominators and reducing modulo $5$ shows that all $4$ terms must be $1/5$. Thus at the chosen $x=x_D$ every $c_{D'}(x)$ with $D'\ne D$ vanishes. The only possible affine relation on the $5$ phases in $D'$ is the weighted sum on the square, up to scale, by doubling and strictness. Hence $(V_{xb})_{b\in D'}$ is proportional to the row of amplitudes $(\alpha_b)_{b\in D'}$. But $e_{D'}^*V$ is supported on that group and gives precisely this amplitude row. Since $x$ is outside $W$, orthogonality forces the restriction to vanish.
+
+The $4$ sites $x_D$ are distinct and cannot be on another minimal square, where $20$ ordinary labels occur at every site. Their rows of $V$ therefore use just their respective groups and the at most $2$ invisible labels. Restricted to these last labels the $4$ rows are pairwise orthogonal, and each is nonzero since the entries $U_{x_D,x_{D'}}$ have modulus $1/5$. This is impossible.
+
+\smallskip
+\noindent\textit{Rank 3.} Now $a\ge2$ and $g\le a$. On a square attaining $R=3$ we have $h_W=3$, $u\le2$ by separation. For $u=1$ the frame sum is a projection since $a=2$. The $3$ groups therefore have size $5$ by integrality. At least $6$ labels are invisible, costing at least $4$ after the $3$ groups have already cost $6$, too much.
+
+For $u=2$ we have $m\ge17$, $C=8$. In increasing order the group sizes $n_1,n_2,n_3$ lie between $5$ and $6$, by adjoining each group last and using $B(7)=5$. Also
+$$2j+B(m-n_1-\ldots-n_j)\le8\qquad (j=1,2,3).$$
+Thus $m\le18$ and the only possibilities are $m=17$ with sizes $(5,6,6)$ or $m=18$ with $(6,6,6)$. Indeed $m-n_1\le12$ and $m-n_1-n_2\le6$. The program \texttt{rigidity25.py} checks this short list as well. Necessarily $a=4$ and $g=4$ or $3$. In the first case the missing spaces exhaust $\mathcal A$, giving a projection and a contradiction. This also applies if any of the $3$ squares in the second case has rank below $3$, using a square of rank $3$.
+
+Otherwise $\mathcal A$ is the orthogonal sum of the $3$ missing lines and a line spanned by a unit vector $l$. If $l$ vanishes on one square, we have a projection there. If it meets all $3$ squares, $U$ takes each missing line into the span of the other $2$, since its image vanishes on its own square. Thus $l$ is an eigenvector. On each square its outer product after restriction belongs to the span of the $3$ line matrices, by compression. It is therefore on one of these lines by the diagonal congruence argument. Adding this term to the frame sum gives a projection on the $3$-dimensional space, so the other $2$ lines each have mass one. At least one of them has $6$ labels, impossible.
+
+\smallskip
+\noindent\textit{Ranks at most 2.} We have $a\ge4$, $g\le3$ and $u=2$ or $3$. Rank zero would require $a\ge8$. If $R=1$ then $a=6$, $g\le2$ and the frame is a projection on a line. Its group has size $5$, while $m\ge17$ and $2+B(m-5)>7$. Hence $R=2$.
+
+For $u=2$ we have $a=4$ and $g\le2$. If $g=2$, the $2$ missing planes exhaust $\mathcal A$. Then $U$ takes one plane isometrically onto the other, impossible since the intervening block has squared Hilbert-Schmidt norm one. Thus $g=1$, $m=20$ and the frame is a projection. For $h_W=2$ the $2$ groups have size $5$ and $4+B(10)>8$. For $h_W\ge3$ each site of $W$ seeing a label of $J$ sees at least $14$ labels of $J$. Indeed the restrictions missed there lie in a line, so the visible labels satisfy at least $h_W-1$ independent affine equations by annihilating the missed outer products. The missed list costs at most $8-2(h_W-1)\le4$ conditionally and has size at most $6$. The total integral weight is $50$, allowing at most $3$ active sites. There must be at least $3$ by orthogonality to constants. On $3$ sites the projection is the full complement of the constant, with nonintegral weight $25(2/3)$.
+
+For $u=3$ and $g=3$ we need $a=6$. All $3$ squares have rank $2$ by the bound on $a$. The missing planes exhaust $\mathcal A$. On the remaining $10$ sites and both intervening rectangles $U$ therefore agrees with the spectral sum over $J$. These $3$ pieces already have squared Hilbert-Schmidt norms $4,6,6$, with sum $16=m$. Thus the latter spectral sum vanishes on the whole square of $15$ sites. The restriction rank there is $6$, giving cost at least $12$ by the same compression argument on the union of the squares, impossible.
+
+The last possibility is $u=3$, $g\le2$. But then $m\ge17$, so the cost is at least $8$ by Theorem~\ref{largecost}, whereas $C=7$.
+
+Thus no unpaired label was left at the start. Since $25=g+2p$, $15\le g+p$ and $g\le5$, we have $g=5$, $p=10$. The $15$ representatives give local coordinates on the patch. In each entry a linear combination of these phases has constant modulus on an open set. Comparing the mixed Fourier coefficients gives just one nonzero coefficient. Freeing the phases gives an extremal affine torus tangent along the patch. Theorem~\ref{globalrigidity} applies on the connected manifold.
+\end{proof}
+
+We give a concrete restriction on what could remain outside this description. A zero of a common eigenvector means a zero of a column of $V$. We must count them along a row, across all the eigenvectors at once.
+
+\begin{samepage}
+\begin{corollary}\label{lastrow}
+If a connected commuting manifold as in Theorem~\ref{rigidtwentyfive} is not open in an extremal affine torus, every common orthonormal eigenbasis $V$ satisfies
+$$25|V_{ia}|^2\in\mathbb Z,\qquad \min_i|\{a:V_{ia}\ne0\}|\in\{9,10,13,16,19\}.$$
+Every column has at least $6$ nonzero entries. The matrices with simple spectrum form a dense open subset of the manifold.
+\end{corollary}
+\end{samepage}
+\begin{proof}
+There is no minimal column and no ratio is constant on a nonempty open patch. The finitely many coincidences of $2$ eigenvalues therefore have union closed with empty interior. At a point of degree at least $15$, take all $25$ labels in the last line of the proof of Theorem~\ref{largecost}. Strictness over $K$ gives integrality. By the theorem some row sees at most $20$ labels. The last line of the table gives the stated possibilities.
+\end{proof}
+
+In particular the existence of a common eigenbasis with at most $5$ zeros in each row suffices for rigidity. The open problem is to exclude the $5$ remaining minimum sizes. The first possible size, $9$, already requires the $9$ visible eigenvalues to have degree exactly $6$ at a generic point. Indeed their cost is at most $10-B(16)=3$, and cost $2$ has been excluded.
+
+We finish with a way of reading the same distinction directly on tangent matrices. If $U(t)$ is a curve in the manifold, the eigenvalues of $-iU(0)^*U'(0)$ are the angular velocities of its eigenvalues. We count distinct velocities, without multiplicities.
+
+\begin{samepage}
+\begin{corollary}\label{velocity25}
+For a manifold $\mathcal M$ as in Theorem~\ref{rigidtwentyfive} put
+$$s(\mathcal M)=\max_{U\in\mathcal M,\ X\in T_U\mathcal M}\left|\operatorname{Spec}(-iU^*X)\right|.$$
+If $\mathcal M$ is open in an extremal affine torus then $s(\mathcal M)=15$. Otherwise $s(\mathcal M)=25$, with simple spectrum for an open dense set of tangent vectors in the tangent bundle.
+\end{corollary}
+\end{samepage}
+\begin{proof}
+On the torus the $5$ lines and $10$ planes carry independent phases. Each plane contributes just one velocity since its $2$ eigenvalues move in opposite positions on the circle. We can prescribe the $15$ velocities arbitrarily at each point.
+
+Otherwise fix a common eigenbasis and write $z_a$ for the eigenvalue functions. For $a\ne b$ the equality of velocities on $X$ means exactly
+$$d(z_a/z_b)_U(X)=0.$$
+By Theorem~\ref{rigidtwentyfive} the differential cannot vanish on an open set, since the ratio would then be constant on a coordinate ball. Thus on a dense open set of base points all these differentials are nonzero. At each such point it suffices to avoid a finite union of proper real hyperplanes in the tangent space. This proves density, and openness follows by continuity.
+\end{proof}
+
+For the original Hadamard matrices $H=5U$ one simply uses $-iH^*H'/25$. In particular, if every tangent motion at every point of a nonempty open patch has a repeated velocity, the entire connected manifold lies in the torus.
+
+\section{Rigidity and the 13 support orbits}
+
+Let us return to the block construction in which each constant vector $g_{ii}$ receives a phase and each pair $g_{ij},g_{ji}$ is interchanged with a common phase. The loop eigenvalues are $z_{ii}$ and each unordered pair contributes $z_{ij},-z_{ij}$. Avoid the finitely many coincidences among these $m^2$ values. For $m>1$ the unitary matrix of common eigenvectors must have a vanishing minor by the finiteness theorem of Hopkins and Nicoara \cite{hn}. Here the block constants already give zero entries.
+
+\begin{samepage}
+\begin{theorem}
+Every flat unitary commuting with a point of simple spectrum in the block interchange torus belongs to the same torus. The flat bases on the different blocks may be chosen independently, with $g_{ii}$ constant on its block.
+\end{theorem}
+\end{samepage}
+
+\begin{proof}
+By simplicity the new unitary is diagonal in the given eigenbasis. On each plane in the ordered basis $g_{ij},g_{ji}$ it has the form
+$$\begin{pmatrix}a&b\\ b&a\end{pmatrix}.$$
+The physical rectangle $B_i\times B_j$ receives just $b g_{ij}g_{ji}^*$, and flatness forces $|b|=1$. Unitarity gives $a=0$. On a constant line there is just one free phase.
+\end{proof}
+
+At repeated eigenvalues this argument stops. In the phased swap of \cite{comm3} all the off-diagonal pairs use a single phase, and a reflection argument on the tangent space deals with the multiplicities for odd prime side. At the real point of Section 5 even the torus through that point is no longer unique.
+
+We can decide the support question in order $16$. Take $4$ blocks of $4$ sites and partition their off-diagonal squares into $6$ pairs $A\times B,B\times A$ of shapes $4\times 4$ or $2\times 8$, up to transposition. Each side must meet each block in zero, $2$ or $4$ sites. Think of the $12$ side vectors, together with the $4$ block constants, as columns of a unitary matrix. The first test below concerns scalar products of columns, the second those of rows.
+
+\begin{enumerate}
+\item No $2$ sides from distinct pairs meet in just one site. Their entire intersection cannot be a $2$-site set in a block on which both sides have size $2$.
+\item For each pair of different sites take the list of $8/|A|$ over all sides $A$ containing both, adding a term $2$ if the sites are in the same block. Every term must be at most the sum of all the others.
+\end{enumerate}
+
+\begin{samepage}
+\begin{theorem}\label{sixsupport}
+A partition of this kind admits mutually orthogonal flat unit vectors on the $12$ sides, each summing to zero in every block, if and only if it passes both tests. In that case all vectors can be chosen real. The possible numbers of short sides are exactly $0,2,4,6$.
+\end{theorem}
+\end{samepage}
+\begin{proof}
+The first test follows from orthogonality and opposite signs up to a phase on a half block. For the second, adjoin the $4$ normalized block constants to the $12$ unit vectors. The rows of this square unitary are orthogonal. Multiplying the lengths of the summands in their scalar products by $8$ gives the indicated lists and hence the polygon inequalities. For example, an overlap on a short side gives a term $8/2=4$. If all the other terms together have length less than $4$, no choice of their arguments can give a zero scalar product.
+
+For sufficiency we give a finite proof, with exhaustive code in \texttt{partitions.py}. Label sites by bits zero through $15$ in $4$ consecutive blocks of $4$. There are $1978$ possible sides of sizes $2$, $4$ or $8$ meeting each block in zero, $2$ or $4$ sites. Form the $6990$ unordered pairs of sides with product of sizes $16$ and disjoint sets of incident blocks. If there is a short side, fix one such pair. Its long side meets blocks in sizes $4+4$ or $4+2+2$. Otherwise use only square pairs and fix one of types $(4,4),(4,2+2),(2+2,2+2)$. Block permutations and independent permutations within blocks bring these $5$ choices to the fixed pairs in the table. We encode a set $A$ by the integer $\sum_{i\in A}2^i$, with the sites numbered from $0$. Thus the first pair $(3,4080)$ consists of $\{0,1\}$ and $\{4,\ldots,11\}$. The counts concern labeled completions for each fixed anchor and may overlap under relabeling.
+
+\begin{center}
+\begin{tabular}{|r|rr|rrrr|}
+\hline
+Anchor & Test one & Removed by $2$ & $0$ & $2$ & $4$ & $6$\\
+\hline
+$(3,4080)$ &346&36&0&133&159&18\\
+$(3,13296)$ &14&9&0&1&4&0\\
+$(15,240)$ &7705&7344&361&0&0&0\\
+$(15,816)$ &34&33&1&0&0&0\\
+$(51,13056)$ &19&18&1&0&0&0\\
+\hline
+\end{tabular}
+\end{center}
+
+To reproduce the second column mark both rectangles of the anchor. Take the first unmarked off-block cell in row order. Branch over every pair covering it without touching a marked cell and satisfying the first test against all chosen pairs. Mark its cells and repeat. Every completion chooses exactly one such pair at each step, proving exhaustiveness. On the completed partitions apply the second test and count its exclusions in column $3$.
+
+For each survivor enumerate on every side the sign vectors with half of each nonempty block intersection positive and first sign positive. Choose one vector at a time, starting with the smallest lists, rejecting each nonzero inner product with a previous vector. Every survivor returns a full choice, checked again by direct pairwise dot products including the $4$ constants. The last $4$ columns give the successful counts by number of short sides and exhaust the survivors. Normalizing the vectors proves sufficiency. Section 5 also gives examples of all $4$ counts.
+\end{proof}
+
+The counts for individual anchors can now be converted into an orbit classification. A support here consists of the $4$ diagonal squares and the $6$ unordered rectangle pairs. It forgets the phases on these sets.
+
+\begin{samepage}
+\begin{theorem}\label{supportorbits}
+For a fixed partition of the $16$ sites into $4$ blocks there are $12835$ labeled admissible supports and exactly $13$ orbits under simultaneous permutations of the blocks and independent permutations within them. The numbers of orbits with $0,2,4,6$ short sides are respectively $3,5,4,1$. These orbits remain distinct as partitions into coefficient supports under independent row and column permutations. In particular there are at least $13$ inequivalent extremal tori under the fixed equivalence of Section 5.
+\end{theorem}
+\end{samepage}
+
+\begin{proof}
+We use the complete lists from Theorem~\ref{sixsupport}. Sort the $2$ masks of every pair in increasing order, then sort the $6$ pairs lexicographically. The preceding $5$ anchored lists give $678$ occurrences of $677$ distinct tuples. Every orbit meets this list by the choice of anchors.
+
+For each tuple still on the list generate its orbit as follows. Start with a list containing only this tuple. For each tuple on the list, in order, apply separately each adjacent transposition within one block and each adjacent transposition of whole blocks preserving internal positions. Sort again after each move. Append any new tuple to the list. When every tuple has been processed, discard this orbit from the initial collection and repeat. The $15$ moves generate the group of order $24^5$ and are involutions. Each output set is closed under the generators, and every tuple in it was reached by their products. This proves that it is exactly one orbit.
+
+The program \texttt{orbits.py} gives the following counts. The middle column lists the individual orbit sizes in increasing order. The lexicographically least tuple in each orbit, its stabilizer order and its number of occurrences in the anchored lists are given in \texttt{orbits.txt}.
+\begin{center}
+\begin{tabular}{|r|r|r|}
+\hline
+Short sides & Orbit sizes & Labeled supports\\
+\hline
+$0$ & $1,108,972$ & $1081$\\
+$2$ & $36,216,648,1296,3888$ & $6084$\\
+$4$ & $54,216,1296,3888$ & $5454$\\
+$6$ & $216$ & $216$\\
+\hline
+\end{tabular}
+\end{center}
+As a check, count incidences with anchor pairs of the $5$ types in the original order, using square anchors only on supports with no short side. The numbers of possible anchor pairs of these types are $72,2592,6,432,3888$. Dividing the $5$ incidence totals by these numbers recovers $310,5,361,1,1$ admissible completions per anchor.
+
+Finally a fixed equivalence preserves the quotient classes of Section 5. The $4$ classes of size $16$ recover the blocks on the row side. For each class of size $32$, group its occupied rows according to equality of their sets of occupied columns. The $2$ resulting groups are precisely the $2$ sides of its rectangle pair. This operation is unchanged by a column permutation. Thus the row permutation alone must carry all the unordered side pairs to the new ones, and must carry blocks to blocks. Conversely any such row permutation, used also on columns, carries the corresponding support partitions to each other. Choosing one real realization per orbit proves the lower bound for tori.
+\end{proof}
+
+The common real point in Section 5 concerns the $4$ explicit examples. If we allow the point to vary there is a further distinction even with all supports fixed.
+
+Orient each bipartite pair by choosing its first side. For a fixed realization of the supports we may change each of the $r$ bipartite coefficients independently by
+$$xy^*+yx^*\ \to\ e^{it_e}xy^*+e^{-it_e}yx^*.$$
+The plane, the support and the moduli of the entries are unchanged. Each choice of these angles therefore gives another extremal torus. On the $m$ blocks generate an equivalence relation by identifying all blocks meeting a given side of a bipartite plane, and all blocks meeting a given tripartite plane. Write $c$ for the number of resulting classes.
+
+For example, with $3$ ordinary blocks one can change the angles of the $3$ interchanges. Conjugation by a scalar on each block removes $2$ of these angles. The sum around the triangle survives. The same calculation works when a side meets several blocks, provided that we first identify the blocks forced to have the same scalar.
+
+\begin{samepage}
+\begin{theorem}\label{continuum}
+Under the fixed equivalence of Section 5 the angle construction has $r-c+1$ real parameters up to finite ambiguity. This number is positive for $m\ge3$ whenever $r>0$. If all planes are bipartite it is at least $\binom{m-1}2$, with strict inequality if some side meets several blocks.
+\end{theorem}
+\end{samepage}
+\begin{proof}
+For any torus record all constant values on it of the quotients
+$$\frac{U_{i_1j_2}U_{i_2j_3}U_{i_3j_1}}{U_{i_2j_1}U_{i_3j_2}U_{i_1j_3}}$$
+as the ordered triples of row indices and column indices vary independently. This finite set is invariant under fixed equivalence since each row and column multiplier cancels.
+
+Let $\theta_{ij}$ be $t_e$ on the first rectangle of pair $e$, $-t_e$ on the opposite rectangle and zero elsewhere. Take both triples in the quotient equal to $(i,j,k)$. Each unordered edge uses a single variable in both orientations, so the quotient is constant on the torus. Under the change of angles its value is multiplied by
+$$\exp\big(2i(\theta_{ij}+\theta_{jk}+\theta_{ki})\big).$$
+Consider first the real linear map of angles to the triangle sums. These sums vanish exactly when $\theta_{ij}=u_i-u_j$ for a list of real numbers $u_i$, as seen by fixing the third site. Such a list is constant on each block. Comparing $2$ sites of one side against a common site of the opposite side shows that it is constant on the former side as well. On a tripartite plane all edges have zero difference and the graph is connected on its occupied sites. Thus $u$ is constant on the indicated $c$ classes. Conversely every such $u$ produces allowed angles by taking the difference across each oriented pair. The only lists giving zero angles are constant on all sites since all cells are covered. This proves that the real kernel has dimension $c-1$.
+
+Every direction in this kernel acts by diagonal conjugation with entries $e^{iu_j}$. The angle torus can therefore be divided by a subtorus of dimension $c-1$. The latter is closed since it is the image of the torus of class phases. On the quotient the character map given by the doubled triangle sums has finite kernel, since its differential is injective and the domain compact. For each fixed equivalence class of tori only finitely many lists of the triangle quotients can occur, since every coordinate belongs to the same finite invariant set. This proves the assertion up to finite ambiguity.
+
+If $m\ge3$ and a bipartite plane has sides $A,B$, there is a site outside $A\cup B$. Indeed their sizes have product $m^2$ and both are at least $2$, so their sum is at most $2+m^2/2<m^2$. A triangle with one site in each side and one outside detects this angle when all others are zero. In the all-bipartite case substitute $r=\binom m2$ and use $c\le m$, with strict inequality if a side spreads over $2$ or more blocks.
+\end{proof}
+
+For the $13$ orbits in order $16$, the angle dimensions $3,4,5,6$ occur respectively $1,4,6,2$ times. The program \texttt{orbits.py} computes the equivalence classes of blocks and independently checks the ranks of the triangle maps by rational elimination. Each orbit thus admits a continuum of inequivalent extremal tori. The parameter count concerns changes of the interchange angles with the side vectors fixed. The side vectors themselves can admit further deformations.
+
+\begin{samepage}
+\begin{question}
+What is the least side $m$ of an extremal torus with a tripartite coefficient? Section 4 and Theorem~\ref{tripartite} give $6\le m\le21$ for this least value. The bounds of Propositions~\ref{smallmodel} and~\ref{varyingcopies} concern particular constructions.
+\end{question}
+\end{samepage}
+
+The other question concerns smooth families. For $m=5$ we can restrict attention to the $5$ minimum row sizes in Corollary~\ref{lastrow}. For general $m$ a positive answer would remove the spectral assumption in Theorem~\ref{nearpaired}.
+
+\begin{samepage}
+\begin{question}
+For $m\ge5$ and a commuting $C^1$ manifold of dimension $m(m+1)/2$ in order $m^2$ with no Hermitian point even up to a scalar, must there exist a point of tangency to an extremal affine torus? Theorem~\ref{globalrigidity} would then apply on the entire connected component through that point.
+\end{question}
+\end{samepage}
+
+\section{Computational checks}
+
+The programs and reference outputs are available on the authors' GitHub pages and on Zenodo. In \texttt{code6-5-6} use Python 3.10 or later with the standard library and assertions enabled.
+
+For Section 5 run \texttt{python3 swaps.py} and compare with \texttt{swaps.txt}. For the unnormalized coefficients with entries $0,1,-1$ it checks disjoint supports, zero products for distinct coefficients and $\sum T_\alpha^2=16I$. It counts rows per coefficient and verifies the common real point for all $8$ subsets of the $3$ changes. The support and dimension proofs do not use this check.
+
+For Lemma~\ref{sixteenminimal} run \texttt{python3 rigidity.py} and compare with \texttt{rigidity.txt}. It enumerates the row partitions of Section 9, finds the least singleton count for each loss and checks the sole survivor by integer inequalities.
+
+For Section 10 run \texttt{python3 rigidity25.py} and compare with \texttt{rigidity25.txt}. It uses integers and fractions for the $324$ possible lists in Lemma~\ref{fourgroups}, checks the cost and cut inequalities in Theorem~\ref{largecost} and lists the possible group sizes at rank $3$ in Theorem~\ref{rigidtwentyfive}. It does not search for numerical eigenbases.
+
+For Theorem~\ref{tripartite} run \texttt{python3 tripartite.py} and compare with \texttt{tripartite.txt}. It checks the Gram matrix, skew complement, graph after identifying the $2$ labels, $9$ set choices, distinct frequencies and rectangle counts at $m=21,24,27,30,60$.
+
+For Theorem~\ref{sixsupport} run \texttt{python3 partitions.py}. The file \texttt{partitions.txt} gives both inventory counts and each anchor's completions by number of short sides and test result. Every positive witness is checked by integer multiplication.
+
+For Theorem~\ref{supportorbits} run \texttt{python3 orbits.py} and compare with \texttt{orbits.txt}. It imports the accepted list from \texttt{partitions.py}, computes orbits under $15$ generators and verifies the $5$ incidence totals. The output uses decimal bit masks. It checks the rank formula of Theorem~\ref{continuum} by rational elimination on the $\binom{16}3$ triangle rows of each representative.
+
+\begingroup\small
+
+\begin{thebibliography}{99}
+\phantomsection\addcontentsline{toc}{section}{References}
+
+\bibitem{families} Banica and Astra, Continuous families of complex Hadamard matrices, \href{https://zenodo.org/records/24877985}{Zenodo 24877985} (2026).
+
+\bibitem{comm1} T. Banica and S. Pineda Montoya, Commuting families of Hadamard matrices 1: affine dimension, preprint (2026).
+
+\bibitem{comm2} T. Banica and S. Pineda Montoya, Commuting families of Hadamard matrices 2: dimension bounds, preprint (2026).
+
+\bibitem{comm3} T. Banica and S. Pineda Montoya, Commuting families of Hadamard matrices 3: high dimensions, preprint (2026).
+
+\bibitem{er} D. Goyeneche, A new method to construct families of complex Hadamard matrices in even dimensions, \emph{J. Math. Phys.} \textbf{54} (2013), 032201.
+
+\bibitem{hn} S. Hopkins and R. Nicoara, A finiteness result for complex Hadamard matrices in maximal abelian self-adjoint subalgebras of $M_n(\mathbb C)$, \emph{Electron. J. Linear Algebra} \textbf{42} (2026), 21-26.
+
+\bibitem{skew} X. Li and G. Yu, The skew-rank of oriented graphs (in Chinese), \emph{Sci. Sin. Math.} \textbf{45} (2015), 93-104, \href{https://arxiv.org/abs/1404.7230}{arXiv:1404.7230}.
+
+\bibitem{syl} J.J. Sylvester, Thoughts on inverse orthogonal matrices, simultaneous signsuccessions, and tessellated pavements in two or more colours, with applications to Newton's rule, ornamental tile-work, and the theory of numbers, \emph{Philos. Mag.} \textbf{34} (1867), 461-475.
+
+\bibitem{sz} F. Sz\"oll\H osi, Parametrizing complex Hadamard matrices, \emph{European J. Combin.} \textbf{29} (2008), 1219-1234.
+
+\bibitem{tad} W. Tadej and K. \.Zyczkowski, A concise guide to complex Hadamard matrices, \emph{Open Syst. Inf. Dyn.} \textbf{13} (2006), 133-177.
+
+\end{thebibliography}
+
+\endgroup
+
+\medskip
+\noindent TB: Researcher, Cergy. \href{https://github.com/teobanica}{github.com/teobanica}, \href{mailto:teo.banica@gmail.com}{teo.banica@gmail.com}\\
+SPM: Researcher, Medellin. \href{https://github.com/sapinedamo}{github.com/sapinedamo}, \href{mailto:sapinedamoscience@gmail.com}{sapinedamoscience@gmail.com}
+\end{document}

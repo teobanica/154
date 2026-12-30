@@ -1,0 +1,10 @@
+Selected centers     classes meeting 4, 8, 10 rows
+none                 (4, 6, 0)
+A                    (4, 4, 2)
+B                    (4, 4, 2)
+C                    (4, 4, 2)
+AB                   (4, 2, 4)
+AC                   (4, 2, 4)
+BC                   (4, 2, 4)
+ABC                  (4, 0, 6)
+PASS: 8 decompositions, 4 distinct row profiles, one common real point.
